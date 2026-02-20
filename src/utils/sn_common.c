@@ -312,9 +312,6 @@ static char *
 srsn_filter_xpath_buf_get_value(const struct lyd_node *node, int *dynamic)
 {
     struct lyd_node_opaq *opaq;
-    const char *ptr;
-    const struct lys_module *mod;
-    char *val_str;
 
     *dynamic = 0;
 
@@ -325,26 +322,7 @@ srsn_filter_xpath_buf_get_value(const struct lyd_node *node, int *dynamic)
 
     opaq = (struct lyd_node_opaq *)node;
 
-    if (!(ptr = strchr(opaq->value, ':'))) {
-        /* no prefix, use it directly */
-        return (char *)opaq->value;
-    }
-
-    /* assume identity, try to get its module */
-    mod = lyplg_type_identity_module(LYD_CTX(node), NULL, opaq->value, ptr - opaq->value, opaq->format,
-            opaq->val_prefix_data);
-
-    if (!mod) {
-        /* unknown module, use as is */
-        return (char *)opaq->value;
-    }
-
-    /* print the module name instead of the prefix */
-    if (asprintf(&val_str, "%s:%s", mod->name, ptr + 1) == -1) {
-        return NULL;
-    }
-    *dynamic = 1;
-    return val_str;
+    return (char *)opaq->value;
 }
 
 /**

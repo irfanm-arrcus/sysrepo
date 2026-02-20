@@ -50,7 +50,7 @@ typedef enum {
 } sr_lock_mode_t;
 
 /** maximum number of system-wide concurrent connection owners of a read lock */
-#define SR_RWLOCK_READ_LIMIT 16
+#define SR_RWLOCK_READ_LIMIT 32
 
 /**
  * @brief Sysrepo read-write lock.
