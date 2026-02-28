@@ -1,0 +1,71 @@
+/**
+ * @file tcommon.h
+ * @author Michal Vasko <mvasko@cesnet.cz>
+ * @brief test configuration header
+ *
+ * @copyright
+ * Copyright (c) 2018 - 2022 Deutsche Telekom AG.
+ * Copyright (c) 2018 - 2022 CESNET, z.s.p.o.
+ *
+ * This source code is licensed under BSD 3-Clause License (the "License").
+ * You may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     https://opensource.org/licenses/BSD-3-Clause
+ */
+#ifndef SRTEST_COMMON_H_
+#define SRTEST_COMMON_H_
+
+#define TESTS_SRC_DIR "/scratch/code/sysrepo/tests"
+
+#define TESTS_REPO_DIR "/scratch/code/sysrepo/build"
+
+/* path to all compiled executables */
+#define SR_BINARY_DIR "/scratch/code/sysrepo/build"
+
+/** default plugin for startup datastore */
+#define SR_DEFAULT_STARTUP_DS "JSON DS file"
+
+/** default plugin for running datastore */
+#define SR_DEFAULT_RUNNING_DS "JSON DS file"
+
+/** default plugin for candidate datastore */
+#define SR_DEFAULT_CANDIDATE_DS "JSON DS file"
+
+/** default plugin for operational datastore */
+#define SR_DEFAULT_OPERATIONAL_DS "JSON DS file"
+
+/** default plugin for factory default datastore */
+#define SR_DEFAULT_FACTORY_DEFAULT_DS "JSON DS file"
+
+/** default plugin for notification datastore */
+#define SR_DEFAULT_NOTIFICATION_DS "JSON notif"
+
+/** implemented ietf-yang-library revision (copied from common.h) */
+#define SR_YANGLIB_REVISION 2019-01-04
+
+#define SR_HAVE_PTHREAD_BARRIER
+#ifndef SR_HAVE_PTHREAD_BARRIER
+# include "pthread_barrier.h"
+#endif
+
+/**
+ * @brief Macro for support of callgrind header and macros.
+ */
+#define SR_HAVE_CALLGRIND
+
+/**
+ * Only function that needs to be called from test code
+ * Initializes callback and facilitates logging to stderr
+ * with timestamps and thread-id
+ */
+void test_log_init(void);
+
+/* Test Logging macros */
+#define TLOG_ERR(...) _test_log(SR_LL_ERR, __VA_ARGS__)
+#define TLOG_WRN(...) _test_log(SR_LL_WRN, __VA_ARGS__)
+#define TLOG_INF(...) _test_log(SR_LL_INF, __VA_ARGS__)
+
+void _test_log(sr_log_level_t ll, ...);
+
+#endif /* SRTEST_COMMON_H_ */

@@ -1,0 +1,457 @@
+[
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/sysrepo.c.o -c /scratch/code/sysrepo/src/sysrepo.c",
+  "file": "/scratch/code/sysrepo/src/sysrepo.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/common.c.o -c /scratch/code/sysrepo/src/common.c",
+  "file": "/scratch/code/sysrepo/src/common.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/ly_wrap.c.o -c /scratch/code/sysrepo/src/ly_wrap.c",
+  "file": "/scratch/code/sysrepo/src/ly_wrap.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/subscr.c.o -c /scratch/code/sysrepo/src/subscr.c",
+  "file": "/scratch/code/sysrepo/src/subscr.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/log.c.o -c /scratch/code/sysrepo/src/log.c",
+  "file": "/scratch/code/sysrepo/src/log.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/replay.c.o -c /scratch/code/sysrepo/src/replay.c",
+  "file": "/scratch/code/sysrepo/src/replay.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/modinfo.c.o -c /scratch/code/sysrepo/src/modinfo.c",
+  "file": "/scratch/code/sysrepo/src/modinfo.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/edit_diff.c.o -c /scratch/code/sysrepo/src/edit_diff.c",
+  "file": "/scratch/code/sysrepo/src/edit_diff.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/lyd_mods.c.o -c /scratch/code/sysrepo/src/lyd_mods.c",
+  "file": "/scratch/code/sysrepo/src/lyd_mods.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/context_change.c.o -c /scratch/code/sysrepo/src/context_change.c",
+  "file": "/scratch/code/sysrepo/src/context_change.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/shm_main.c.o -c /scratch/code/sysrepo/src/shm_main.c",
+  "file": "/scratch/code/sysrepo/src/shm_main.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/shm_ext.c.o -c /scratch/code/sysrepo/src/shm_ext.c",
+  "file": "/scratch/code/sysrepo/src/shm_ext.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/shm_mod.c.o -c /scratch/code/sysrepo/src/shm_mod.c",
+  "file": "/scratch/code/sysrepo/src/shm_mod.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/shm_sub.c.o -c /scratch/code/sysrepo/src/shm_sub.c",
+  "file": "/scratch/code/sysrepo/src/shm_sub.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/sr_cond/sr_cond_futex.c.o -c /scratch/code/sysrepo/src/sr_cond/sr_cond_futex.c",
+  "file": "/scratch/code/sysrepo/src/sr_cond/sr_cond_futex.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/plugins/ds_json.c.o -c /scratch/code/sysrepo/src/plugins/ds_json.c",
+  "file": "/scratch/code/sysrepo/src/plugins/ds_json.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/plugins/ntf_json.c.o -c /scratch/code/sysrepo/src/plugins/ntf_json.c",
+  "file": "/scratch/code/sysrepo/src/plugins/ntf_json.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/plugins/common_json.c.o -c /scratch/code/sysrepo/src/plugins/common_json.c",
+  "file": "/scratch/code/sysrepo/src/plugins/common_json.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/utils/values.c.o -c /scratch/code/sysrepo/src/utils/values.c",
+  "file": "/scratch/code/sysrepo/src/utils/values.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/utils/xpath.c.o -c /scratch/code/sysrepo/src/utils/xpath.c",
+  "file": "/scratch/code/sysrepo/src/utils/xpath.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/utils/error_format.c.o -c /scratch/code/sysrepo/src/utils/error_format.c",
+  "file": "/scratch/code/sysrepo/src/utils/error_format.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/utils/nacm.c.o -c /scratch/code/sysrepo/src/utils/nacm.c",
+  "file": "/scratch/code/sysrepo/src/utils/nacm.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/utils/subscribed_notifications.c.o -c /scratch/code/sysrepo/src/utils/subscribed_notifications.c",
+  "file": "/scratch/code/sysrepo/src/utils/subscribed_notifications.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/utils/sn_common.c.o -c /scratch/code/sysrepo/src/utils/sn_common.c",
+  "file": "/scratch/code/sysrepo/src/utils/sn_common.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/utils/sn_yang_push.c.o -c /scratch/code/sysrepo/src/utils/sn_yang_push.c",
+  "file": "/scratch/code/sysrepo/src/utils/sn_yang_push.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/src/utils/sn_yp_notification.c.o -c /scratch/code/sysrepo/src/utils/sn_yp_notification.c",
+  "file": "/scratch/code/sysrepo/src/utils/sn_yp_notification.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -fvisibility=hidden -o CMakeFiles/srobj.dir/compat/compat.c.o -c /scratch/code/sysrepo/compat/compat.c",
+  "file": "/scratch/code/sysrepo/compat/compat.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepoctl.dir/src/executables/sysrepoctl.c.o -c /scratch/code/sysrepo/src/executables/sysrepoctl.c",
+  "file": "/scratch/code/sysrepo/src/executables/sysrepoctl.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepoctl.dir/compat/compat.c.o -c /scratch/code/sysrepo/compat/compat.c",
+  "file": "/scratch/code/sysrepo/compat/compat.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepocfg.dir/src/executables/sysrepocfg.c.o -c /scratch/code/sysrepo/src/executables/sysrepocfg.c",
+  "file": "/scratch/code/sysrepo/src/executables/sysrepocfg.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepocfg.dir/compat/compat.c.o -c /scratch/code/sysrepo/compat/compat.c",
+  "file": "/scratch/code/sysrepo/compat/compat.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepo-plugind.dir/src/executables/srpd_rotation.c.o -c /scratch/code/sysrepo/src/executables/srpd_rotation.c",
+  "file": "/scratch/code/sysrepo/src/executables/srpd_rotation.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepo-plugind.dir/src/executables/srpd_oper_poll_diff.c.o -c /scratch/code/sysrepo/src/executables/srpd_oper_poll_diff.c",
+  "file": "/scratch/code/sysrepo/src/executables/srpd_oper_poll_diff.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepo-plugind.dir/src/executables/srpd_common.c.o -c /scratch/code/sysrepo/src/executables/srpd_common.c",
+  "file": "/scratch/code/sysrepo/src/executables/srpd_common.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepo-plugind.dir/src/executables/sysrepo-plugind.c.o -c /scratch/code/sysrepo/src/executables/sysrepo-plugind.c",
+  "file": "/scratch/code/sysrepo/src/executables/sysrepo-plugind.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sysrepo-plugind.dir/compat/compat.c.o -c /scratch/code/sysrepo/compat/compat.c",
+  "file": "/scratch/code/sysrepo/compat/compat.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_modules.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_modules.dir/test_modules.c.o -c /scratch/code/sysrepo/tests/test_modules.c",
+  "file": "/scratch/code/sysrepo/tests/test_modules.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_context_change.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_context_change.dir/test_context_change.c.o -c /scratch/code/sysrepo/tests/test_context_change.c",
+  "file": "/scratch/code/sysrepo/tests/test_context_change.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_validation.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_validation.dir/test_validation.c.o -c /scratch/code/sysrepo/tests/test_validation.c",
+  "file": "/scratch/code/sysrepo/tests/test_validation.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_edit.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_edit.dir/test_edit.c.o -c /scratch/code/sysrepo/tests/test_edit.c",
+  "file": "/scratch/code/sysrepo/tests/test_edit.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_candidate.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_candidate.dir/test_candidate.c.o -c /scratch/code/sysrepo/tests/test_candidate.c",
+  "file": "/scratch/code/sysrepo/tests/test_candidate.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_oper_pull.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_oper_pull.dir/test_oper_pull.c.o -c /scratch/code/sysrepo/tests/test_oper_pull.c",
+  "file": "/scratch/code/sysrepo/tests/test_oper_pull.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_oper_push.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_oper_push.dir/test_oper_push.c.o -c /scratch/code/sysrepo/tests/test_oper_push.c",
+  "file": "/scratch/code/sysrepo/tests/test_oper_push.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_lock.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_lock.dir/test_lock.c.o -c /scratch/code/sysrepo/tests/test_lock.c",
+  "file": "/scratch/code/sysrepo/tests/test_lock.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_apply_changes.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_apply_changes.dir/test_apply_changes.c.o -c /scratch/code/sysrepo/tests/test_apply_changes.c",
+  "file": "/scratch/code/sysrepo/tests/test_apply_changes.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_copy_config.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_copy_config.dir/test_copy_config.c.o -c /scratch/code/sysrepo/tests/test_copy_config.c",
+  "file": "/scratch/code/sysrepo/tests/test_copy_config.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_rpc_action.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_rpc_action.dir/test_rpc_action.c.o -c /scratch/code/sysrepo/tests/test_rpc_action.c",
+  "file": "/scratch/code/sysrepo/tests/test_rpc_action.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_notif.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_notif.dir/test_notif.c.o -c /scratch/code/sysrepo/tests/test_notif.c",
+  "file": "/scratch/code/sysrepo/tests/test_notif.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_get.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_get.dir/test_get.c.o -c /scratch/code/sysrepo/tests/test_get.c",
+  "file": "/scratch/code/sysrepo/tests/test_get.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_process.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_process.dir/test_process.c.o -c /scratch/code/sysrepo/tests/test_process.c",
+  "file": "/scratch/code/sysrepo/tests/test_process.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_multi_connection.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_multi_connection.dir/test_multi_connection.c.o -c /scratch/code/sysrepo/tests/test_multi_connection.c",
+  "file": "/scratch/code/sysrepo/tests/test_multi_connection.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_nacm.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_nacm.dir/test_nacm.c.o -c /scratch/code/sysrepo/tests/test_nacm.c",
+  "file": "/scratch/code/sysrepo/tests/test_nacm.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_rotation.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_rotation.dir/test_rotation.c.o -c /scratch/code/sysrepo/tests/test_rotation.c",
+  "file": "/scratch/code/sysrepo/tests/test_rotation.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_sub_notif.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_sub_notif.dir/test_sub_notif.c.o -c /scratch/code/sysrepo/tests/test_sub_notif.c",
+  "file": "/scratch/code/sysrepo/tests/test_sub_notif.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_plugin.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_plugin.dir/test_plugin.c.o -c /scratch/code/sysrepo/tests/test_plugin.c",
+  "file": "/scratch/code/sysrepo/tests/test_plugin.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_rwlock.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_rwlock.dir/test_rwlock.c.o -c /scratch/code/sysrepo/tests/test_rwlock.c",
+  "file": "/scratch/code/sysrepo/tests/test_rwlock.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_yang_push_envelope.dir/tcommon.c.o -c /scratch/code/sysrepo/tests/tcommon.c",
+  "file": "/scratch/code/sysrepo/tests/tcommon.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/test_yang_push_envelope.dir/test_yang_push_envelope.c.o -c /scratch/code/sysrepo/tests/test_yang_push_envelope.c",
+  "file": "/scratch/code/sysrepo/tests/test_yang_push_envelope.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/tests",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -I/scratch/code/sysrepo/tests -I/scratch/code/sysrepo/build/tests -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sr_perf.dir/perf.c.o -c /scratch/code/sysrepo/tests/perf.c",
+  "file": "/scratch/code/sysrepo/tests/perf.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/application_changes_example.dir/application_changes_example.c.o -c /scratch/code/sysrepo/examples/application_changes_example.c",
+  "file": "/scratch/code/sysrepo/examples/application_changes_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sr_set_item_example.dir/sr_set_item_example.c.o -c /scratch/code/sysrepo/examples/sr_set_item_example.c",
+  "file": "/scratch/code/sysrepo/examples/sr_set_item_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/sr_get_items_example.dir/sr_get_items_example.c.o -c /scratch/code/sysrepo/examples/sr_get_items_example.c",
+  "file": "/scratch/code/sysrepo/examples/sr_get_items_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/notif_subscribe_example.dir/notif_subscribe_example.c.o -c /scratch/code/sysrepo/examples/notif_subscribe_example.c",
+  "file": "/scratch/code/sysrepo/examples/notif_subscribe_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/notif_send_example.dir/notif_send_example.c.o -c /scratch/code/sysrepo/examples/notif_send_example.c",
+  "file": "/scratch/code/sysrepo/examples/notif_send_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/rpc_send_example.dir/rpc_send_example.c.o -c /scratch/code/sysrepo/examples/rpc_send_example.c",
+  "file": "/scratch/code/sysrepo/examples/rpc_send_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/rpc_subscribe_example.dir/rpc_subscribe_example.c.o -c /scratch/code/sysrepo/examples/rpc_subscribe_example.c",
+  "file": "/scratch/code/sysrepo/examples/rpc_subscribe_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/oper_data_pull_example.dir/oper_data_pull_example.c.o -c /scratch/code/sysrepo/examples/oper_data_pull_example.c",
+  "file": "/scratch/code/sysrepo/examples/oper_data_pull_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/oper_data_push_example.dir/oper_data_push_example.c.o -c /scratch/code/sysrepo/examples/oper_data_push_example.c",
+  "file": "/scratch/code/sysrepo/examples/oper_data_push_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/oper_pull_push_example.dir/oper_pull_push_example.c.o -c /scratch/code/sysrepo/examples/oper_pull_push_example.c",
+  "file": "/scratch/code/sysrepo/examples/oper_pull_push_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc  -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIE -o CMakeFiles/oper_data_poll_example.dir/oper_data_poll_example.c.o -c /scratch/code/sysrepo/examples/oper_data_poll_example.c",
+  "file": "/scratch/code/sysrepo/examples/oper_data_poll_example.c"
+},
+{
+  "directory": "/scratch/code/sysrepo/build/examples",
+  "command": "/usr/bin/cc -Doven_EXPORTS -I/scratch/code/sysrepo/build/compat -I/scratch/code/sysrepo/src -I/scratch/code/sysrepo/src/plugins -I/scratch/code/sysrepo/build -g -O0  -Wall -Wextra -Wpedantic -std=c11 -g -fPIC -o CMakeFiles/oven.dir/plugin/oven.c.o -c /scratch/code/sysrepo/examples/plugin/oven.c",
+  "file": "/scratch/code/sysrepo/examples/plugin/oven.c"
+}
+]

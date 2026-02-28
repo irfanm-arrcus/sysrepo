@@ -36,6 +36,7 @@
 #include "compat.h"
 #include "log.h"
 #include "ly_wrap.h"
+#include "sn_yp_notification.h"
 #include "sysrepo.h"
 
 static struct srsn_state snstate = {
@@ -1150,38 +1151,75 @@ sr_error_info_t *
 srsn_ntf_send(struct srsn_sub *sub, const struct timespec *timestamp, const struct lyd_node *ly_ntf)
 {
     sr_error_info_t *err_info = NULL;
-    struct iovec bufs[3];
+    struct iovec bufs[4];
     uint32_t size;
-    char *ntf_lyb = NULL;
+    char *buf = NULL;
+    uint8_t type;
+    struct lyd_node *ly_env = NULL;
 
-    /* 1) write the timestamp */
-    bufs[0].iov_base = (void *)timestamp;
-    bufs[0].iov_len = sizeof *timestamp;
+    /* Determine whether to wrap in a ietf-yp-notification:envelope. */
+    int envelope_enabled = srsn_yp_ntf_envelope_enabled();
+    SR_LOG_DBG("srsn_ntf_send: sub_id=%"PRIu32", envelope_enabled=%d", sub->id, envelope_enabled);
 
-    /* get the LYB notification data */
-    if ((err_info = sr_lyd_print_data(ly_ntf, LYD_LYB, 0, -1, &ntf_lyb, &size))) {
-        goto cleanup;
+    if (envelope_enabled) {
+        type = SRSN_PIPE_TYPE_ENVELOPE;
+        SR_LOG_DBG("srsn_ntf_send: building envelope for sub_id=%"PRIu32, sub->id);
+        if ((err_info = srsn_yp_ntf_build_envelope(sub, timestamp, ly_ntf, &ly_env))) {
+            SR_LOG_WRN("srsn_ntf_send: failed to build envelope for sub_id=%"PRIu32": %s",
+                    sub->id, err_info ? err_info->err[0].message : "unknown");
+            goto cleanup;
+        }
+        SR_LOG_DBG("srsn_ntf_send: envelope built successfully");
+        if ((err_info = sr_lyd_print_data(ly_env, LYD_XML, 0, -1, &buf, &size))) {
+            SR_LOG_WRN("srsn_ntf_send: failed to serialize envelope: %s",
+                    err_info ? err_info->err[0].message : "unknown");
+            goto cleanup;
+        }
+        SR_LOG_DBG("srsn_ntf_send: envelope serialized, size=%u bytes", size);
+    } else {
+        type = SRSN_PIPE_TYPE_NOTIF;
+        SR_LOG_DBG("srsn_ntf_send: sending notification without envelope for sub_id=%"PRIu32, sub->id);
+        if ((err_info = sr_lyd_print_data(ly_ntf, LYD_LYB, 0, -1, &buf, &size))) {
+            SR_LOG_WRN("srsn_ntf_send: failed to serialize notification: %s",
+                    err_info ? err_info->err[0].message : "unknown");
+            goto cleanup;
+        }
+        SR_LOG_DBG("srsn_ntf_send: notification serialized (LYB), size=%u bytes", size);
     }
 
-    /* 2) write LYB size */
-    bufs[1].iov_base = &size;
-    bufs[1].iov_len = sizeof size;
+    /* 1) type byte */
+    bufs[0].iov_base = &type;
+    bufs[0].iov_len = sizeof type;
 
-    /* 3) write LYB data */
-    bufs[2].iov_base = ntf_lyb;
-    bufs[2].iov_len = size;
+    /* 2) timestamp */
+    bufs[1].iov_base = (void *)timestamp;
+    bufs[1].iov_len = sizeof *timestamp;
+
+    /* 3) data size */
+    bufs[2].iov_base = &size;
+    bufs[2].iov_len = sizeof size;
+
+    /* 4) data */
+    bufs[3].iov_base = buf;
+    bufs[3].iov_len = size;
 
     /* atomic vector write */
-    if (writev(sub->wfd, bufs, 3) == -1) {
+    SR_LOG_DBG("srsn_ntf_send: writing notification to fd=%d, type=%u, data_size=%u bytes",
+            sub->wfd, type, size);
+    if (writev(sub->wfd, bufs, 4) == -1) {
         sr_errinfo_new(&err_info, SR_ERR_SYS, "Failed to write a notification (%s).", strerror(errno));
+        SR_LOG_WRN("srsn_ntf_send: writev failed for sub_id=%"PRIu32": %s", sub->id, strerror(errno));
         goto cleanup;
     }
 
     /* increase sent notification count */
     ATOMIC_INC_RELAXED(sub->sent_count);
+    SR_LOG_DBG("srsn_ntf_send: notification sent successfully, sent_count now=%"PRIu64,
+            ATOMIC_LOAD_RELAXED(sub->sent_count));
 
 cleanup:
-    free(ntf_lyb);
+    free(buf);
+    lyd_free_all(ly_env);
     return err_info;
 }
 
@@ -1207,7 +1245,7 @@ wait:
         /* TIMER COND WAIT */
         r = pthread_cond_clockwait(&sntimer->cond, &sntimer->lock, CLOCK_REALTIME, &trigger);
 
-        if (!sntimer->tid) {
+        if (sntimer->stop) {
             /* we should terminate */
             goto cleanup;
         }
@@ -1270,20 +1308,23 @@ srsn_create_timer(void (*cb)(void *arg, int *freed), void *arg, const struct tim
 void
 srsn_update_timer(const struct timespec *trigger, const struct timespec *interval, struct srsn_timer *sntimer)
 {
-    sr_error_info_t *err_info = NULL;
     pthread_t tid = 0;
-    int r;
 
     /* TIMER LOCK */
     pthread_mutex_lock(&sntimer->lock);
 
-    /* timer must exist if it is not just a cleanup */
-    assert(!trigger || sntimer->tid);
+    if (trigger) {
+        sntimer->trigger = *trigger;
+    }
+    if (interval) {
+        sntimer->interval = *interval;
+    }
 
-    if (!trigger) {
+    if (!trigger && !interval) {
+        /* terminate */
+        sntimer->stop = 1;
         if (sntimer->tid) {
-            /* stop the timer, thread will terminate on its own */
-            if (pthread_self() == sntimer->tid) {
+            if (pthread_equal(pthread_self(), sntimer->tid)) {
                 /* use detach because this is the timer thread itself */
                 pthread_detach(sntimer->tid);
             } else {
@@ -1291,29 +1332,17 @@ srsn_update_timer(const struct timespec *trigger, const struct timespec *interva
             }
             sntimer->tid = 0;
         }
-    } else {
-        /* update trigger and/or interval */
-        sntimer->trigger = *trigger;
-        if (interval) {
-            sntimer->interval = *interval;
-        } else {
-            sntimer->interval.tv_sec = 0;
-            sntimer->interval.tv_nsec = 0;
-        }
     }
 
-    /* COND SIGNAL */
-    pthread_cond_signal(&sntimer->cond);
+    /* wake up the thread */
+    pthread_cond_broadcast(&sntimer->cond);
 
     /* TIMER UNLOCK */
     pthread_mutex_unlock(&sntimer->lock);
 
+    /* join the thread */
     if (tid) {
-        /* wait until the thread finishes */
-        if ((r = pthread_join(tid, NULL))) {
-            sr_errinfo_new(&err_info, SR_ERR_SYS, "Failed to join a thread (%s).", strerror(r));
-            sr_errinfo_free(&err_info);
-        }
+        pthread_join(tid, NULL);
     }
 }
 

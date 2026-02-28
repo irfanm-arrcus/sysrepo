@@ -1,0 +1,28 @@
+module arrcus-if-type {
+  yang-version 1.1;
+  namespace "https://arrcus.com/yang/arrcus-if-type";
+  prefix arr-if;
+
+  import ietf-interfaces {
+    prefix if;
+  }
+
+  organization "Arrcus";
+  contact "support@arrcus.com";
+  description
+    "Test support identities for interface types used in validation samples.";
+
+  revision 2026-01-31 {
+    description "Initial revision.";
+  }
+
+  identity ethernetCsmacd {
+    base if:interface-type;
+    description "Dummy ethernet identity for validation.";
+  }
+
+  identity loopback {
+    base if:interface-type;
+    description "Dummy loopback identity for validation.";
+  }
+}

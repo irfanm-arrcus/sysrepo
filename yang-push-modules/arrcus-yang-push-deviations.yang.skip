@@ -1,0 +1,31 @@
+module arrcus-yang-push-deviations {
+  yang-version 1.1;
+  namespace "http://arrcus.com/yang/arrcus-yang-push-deviations";
+  prefix ayp-dev;
+
+  import ietf-subscribed-notifications {
+    prefix sn;
+  }
+
+  description
+    "Deviations for YANG-Push to enable configured subscriptions.
+     This enables testing of CDB subscription mechanisms by making
+     the subscriptions container writable via configuration.";
+
+  revision 2026-02-16 {
+    description
+      "Initial version - Enable 'configured' feature to make subscriptions
+       writable via configuration datastore for testing purposes.";
+  }
+
+  // Enable the 'configured' feature so subscriptions can be created via config
+  deviation "/sn:subscriptions" {
+    deviate add {
+      config true;
+    }
+    description
+      "Make subscriptions container explicitly writable.
+       This allows subscriptions to be created via CLI config mode
+       and triggers CDB subscription notifications for testing.";
+  }
+}

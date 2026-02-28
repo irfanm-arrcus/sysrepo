@@ -25,7 +25,8 @@
 #include "common_types.h"
 #include "sysrepo_types.h"
 
-#define SR_SHM_VER 23   /**< Main, mod, and ext SHM version of their expected content structures. */
+/** Main SHM version of this sysrepo. */
+#define SR_SHM_VER 25   /**< Main, mod, and ext SHM version of their expected content structures. */
 #define SR_MAIN_SHM_LOCK "sr_main_lock"     /**< Main SHM file lock name. */
 
 /**
@@ -153,6 +154,7 @@ typedef struct {
                                      mod data locks. */
     uint32_t oper_push_data_count;  /**< Number of oper push data entries, also protected by operational DS
                                      mod data locks */
+    struct timespec oper_push_ts;   /**< Timestamp of the last operational push data modification. */
 
     struct {
         sr_rwlock_t lock;       /**< Process-shared lock for reading or preventing changes (READ) or modifying (WRITE)

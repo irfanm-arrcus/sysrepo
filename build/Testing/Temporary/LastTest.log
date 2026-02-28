@@ -1,0 +1,65 @@
+Start testing: Feb 28 21:52 UTC
+----------------------------------------------------------
+24/45 Testing: test_yang_push_envelope
+24/45 Test: test_yang_push_envelope
+Command: "/scratch/code/sysrepo/build/tests/test_yang_push_envelope"
+Directory: /scratch/code/sysrepo/build/tests
+"test_yang_push_envelope" start time: Feb 28 21:52 UTC
+Output:
+----------------------------------------------------------
+[==========] Running 7 test(s).
+[ RUN      ] test_observation_periodic
+[       OK ] test_observation_periodic
+[ RUN      ] test_observation_initial_state
+[       OK ] test_observation_initial_state
+[ RUN      ] test_observation_on_change
+[       OK ] test_observation_on_change
+[ RUN      ] test_envelope_default_off
+[       OK ] test_envelope_default_off
+[ RUN      ] test_envelope_wrap
+[       OK ] test_envelope_wrap
+[ RUN      ] test_periodic_free_while_timer_running
+[       OK ] test_periodic_free_while_timer_running
+[ RUN      ] test_observation_timestamp_accuracy
+[       OK ] test_observation_timestamp_accuracy
+[==========] 7 test(s) run.
+[  PASSED  ] 7 test(s).
+<end of output>
+Test time =   0.36 sec
+----------------------------------------------------------
+Test Passed.
+"test_yang_push_envelope" end time: Feb 28 21:52 UTC
+"test_yang_push_envelope" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/45 Testing: tests_clear_repos
+2/45 Test: tests_clear_repos
+Command: "/usr/bin/rm" "-rf" "/scratch/code/sysrepo/build/test_repositories"
+Directory: /scratch/code/sysrepo/build/tests
+"tests_clear_repos" start time: Feb 28 21:52 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"tests_clear_repos" end time: Feb 28 21:52 UTC
+"tests_clear_repos" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/45 Testing: tests_clear_shm
+3/45 Test: tests_clear_shm
+Command: "/usr/bin/find" "/dev/shm/" "-maxdepth" "1" "-readable" "-name" "_tests_sr_*" "-delete"
+Directory: /scratch/code/sysrepo/build/tests
+"tests_clear_shm" start time: Feb 28 21:52 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"tests_clear_shm" end time: Feb 28 21:52 UTC
+"tests_clear_shm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Feb 28 21:52 UTC

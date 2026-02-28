@@ -270,7 +270,8 @@ set(LIB_SRC
     src/utils/nacm.c
     src/utils/subscribed_notifications.c
     src/utils/sn_common.c
-    src/utils/sn_yang_push.c)
+    src/utils/sn_yang_push.c
+    src/utils/sn_yp_notification.c)
 
 set(SYSREPOCTL_SRC
     src/executables/sysrepoctl.c)

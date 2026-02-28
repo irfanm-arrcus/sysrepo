@@ -1,0 +1,24 @@
+module ietf-subscribed-notifications-annotations {
+  yang-version 1.1;
+  namespace "http://tail-f.com/ns/ietf-subscribed-notifications-annotations";
+  prefix sn-ann;
+
+  import ietf-subscribed-notifications {
+    prefix sn;
+  }
+
+  import tailf-common {
+    prefix tailf;
+  }
+
+  description
+    "Annotations for ietf-subscribed-notifications module to export to all northbound interfaces.";
+
+  revision 2026-02-16 {
+    description "Initial version - export to all agents including CDB";
+  }
+
+  tailf:annotate-module ietf-subscribed-notifications {
+    tailf:export all;
+  }
+}

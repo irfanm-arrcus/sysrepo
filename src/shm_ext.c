@@ -178,11 +178,12 @@ sr_shmext_open(sr_shm_t *shm, int zero)
     }
 
     shm->fd = sr_open(shm_name, O_RDWR | O_CREAT, SR_SHM_PERM);
-    free(shm_name);
     if (shm->fd == -1) {
-        sr_errinfo_new(&err_info, SR_ERR_SYS, "Failed to open ext shared memory (%s).", strerror(errno));
+        sr_errinfo_new(&err_info, SR_ERR_SYS, "Failed to open ext shared memory file '%s' (%s).", shm_name, strerror(errno));
+        free(shm_name);
         goto error;
     }
+    free(shm_name);
 
     /* either zero the memory or keep it exactly the way it was */
     if ((err_info = sr_shm_remap(shm, zero ? SR_SHM_SIZE(sizeof(sr_ext_shm_t)) : 0))) {

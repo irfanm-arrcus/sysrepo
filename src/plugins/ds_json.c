@@ -39,6 +39,7 @@
 
 #include "common_json.h"
 #include "sysrepo.h"
+#include "../common.h"
 
 #define srpds_name "JSON DS file"  /**< plugin name */
 
@@ -475,6 +476,17 @@ srpds_json_load(const struct lys_module *mod, sr_datastore_t ds, sr_cid_t cid, u
 
         err_info = srpjson_open_error(srpds_name, path);
         goto cleanup;
+    }
+
+    if (ds == SR_DS_OPERATIONAL) {
+        struct stat st;
+
+        if (fstat(fd, &st) == 0) {
+            if ((st.st_mtim.tv_sec > sr_oper_mod_ts.tv_sec) ||
+                    ((st.st_mtim.tv_sec == sr_oper_mod_ts.tv_sec) && (st.st_mtim.tv_nsec > sr_oper_mod_ts.tv_nsec))) {
+                sr_oper_mod_ts = st.st_mtim;
+            }
+        }
     }
 
     /* set parse options */

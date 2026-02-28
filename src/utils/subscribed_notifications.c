@@ -35,6 +35,7 @@
 #include "shm_mod.h"
 #include "sn_common.h"
 #include "sn_yang_push.h"
+#include "sn_yp_notification.h"
 
 API int
 srsn_filter_subtree2xpath(const struct lyd_node *subtree, sr_session_ctx_t *session, char **xpath_filter)
@@ -411,7 +412,7 @@ srsn_yang_push_on_change(sr_session_ctx_t *session, sr_datastore_t ds, const cha
     pthread_cond_init(&s->damp_sntimer.cond, NULL);
 
     /* send the initial update notification */
-    if (sync_on_start && (err_info = srsn_yp_ntf_update_send(s))) {
+    if (sync_on_start && (err_info = srsn_yp_ntf_update_send(s, SRSN_YP_PIT_INITIAL_STATE))) {
         goto cleanup;
     }
 
@@ -473,7 +474,7 @@ srsn_yang_push_on_change_resync(uint32_t sub_id)
     srsn_yp_reset_patch_id(sub);
 
     /* send the update notification */
-    if ((err_info = srsn_yp_ntf_update_send(sub))) {
+    if ((err_info = srsn_yp_ntf_update_send(sub, SRSN_YP_PIT_INITIAL_STATE))) {
         goto cleanup;
     }
 
@@ -948,11 +949,27 @@ srsn_read_notif(int fd, const struct ly_ctx *ly_ctx, struct timespec *timestamp,
 {
     sr_error_info_t *err_info = NULL;
     int rc = SR_ERR_OK;
+    uint8_t type;
     uint32_t size;
     char *buf = NULL;
     ssize_t r, rr;
 
     SR_CHECK_ARG_APIRET(!ly_ctx || !timestamp || !notif, NULL, err_info);
+
+    /* 0) read the message type byte */
+    if ((r = read(fd, &type, sizeof type)) != sizeof type) {
+        if ((r == -1) && ((errno == EAGAIN) || (errno == EWOULDBLOCK))) {
+            /* timed out */
+            rc = SR_ERR_TIME_OUT;
+        } else if (!r) {
+            /* end-of-file */
+            rc = SR_ERR_UNSUPPORTED;
+        } else {
+            /* error */
+            sr_errinfo_new(&err_info, SR_ERR_SYS, "Failed to read notification type (%s).", strerror(errno));
+        }
+        goto cleanup;
+    }
 
     /* 1) read the timestamp */
     if ((r = read(fd, timestamp, sizeof *timestamp)) != sizeof *timestamp) {
@@ -1002,8 +1019,17 @@ srsn_read_notif(int fd, const struct ly_ctx *ly_ctx, struct timespec *timestamp,
     buf[size] = '\0';
 
     /* parse the notification */
-    if ((err_info = sr_lyd_parse_op(ly_ctx, buf, LYD_LYB, LYD_TYPE_NOTIF_YANG, notif))) {
-        goto cleanup;
+    if (type == SRSN_PIPE_TYPE_ENVELOPE) {
+        /* XML-serialised ietf-yp-notification:envelope */
+        if (lyd_parse_data_mem(ly_ctx, buf, LYD_XML, 0, LYD_VALIDATE_PRESENT, notif) != LY_SUCCESS) {
+            sr_errinfo_new(&err_info, SR_ERR_LY, "%s", ly_last_logmsg());
+            goto cleanup;
+        }
+    } else {
+        /* LYB-serialised yang notification (original format) */
+        if ((err_info = sr_lyd_parse_op(ly_ctx, buf, LYD_LYB, LYD_TYPE_NOTIF_YANG, notif))) {
+            goto cleanup;
+        }
     }
 
 cleanup:

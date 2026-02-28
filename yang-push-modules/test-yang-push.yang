@@ -1,0 +1,40 @@
+module test-yang-push {
+  yang-version 1.1;
+  namespace "http://arrcus.com/yang/test-yang-push";
+  prefix test-yp;
+
+  description
+    "Test module for YANG-Push callback verification.
+     Provides a simple writable container to test CDB subscriptions.";
+
+  revision 2026-02-16 {
+    description "Initial test module";
+  }
+
+  container test-subscriptions {
+    description
+      "Simple test container for verifying CDB callbacks";
+    
+    list test-subscription {
+      key "id";
+      description
+        "Test subscription entry";
+      
+      leaf id {
+        type uint32;
+        description "Subscription ID";
+      }
+      
+      leaf name {
+        type string;
+        description "Subscription name";
+      }
+      
+      leaf enabled {
+        type boolean;
+        default true;
+        description "Enable/disable flag";
+      }
+    }
+  }
+}

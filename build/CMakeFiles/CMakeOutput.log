@@ -1,0 +1,1172 @@
+The system is: Linux - 6.1.0-42-amd64 - x86_64
+Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+Compiler: /usr/bin/cc 
+Build flags: 
+Id flags:  
+
+The output was:
+0
+
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+
+The C compiler identification is GNU, found in "/scratch/code/sysrepo/build/CMakeFiles/3.25.1/CompilerIdC/a.out"
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler: /usr/bin/c++ 
+Build flags: 
+Id flags:  
+
+The output was:
+0
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+
+The CXX compiler identification is GNU, found in "/scratch/code/sysrepo/build/CMakeFiles/3.25.1/CompilerIdCXX/a.out"
+
+Detecting C compiler ABI info compiled with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-qJFMW7
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_58c88/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_58c88.dir/build.make CMakeFiles/cmTC_58c88.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-qJFMW7'
+Building C object CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o
+/usr/bin/cc   -v -o CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c
+Using built-in specs.
+COLLECT_GCC=/usr/bin/cc
+OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+OFFLOAD_TARGET_DEFAULT=1
+Target: x86_64-linux-gnu
+Configured with: ../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) 
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_58c88.dir/'
+ /usr/lib/gcc/x86_64-linux-gnu/12/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_58c88.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccxZpBFg.s
+GNU C17 (Debian 12.2.0-14+deb12u1) version 12.2.0 (x86_64-linux-gnu)
+	compiled by GNU C version 12.2.0, GMP version 6.2.1, MPFR version 4.2.0, MPC version 1.3.1, isl version isl-0.25-GMP
+
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/include-fixed"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/lib/gcc/x86_64-linux-gnu/12/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+GNU C17 (Debian 12.2.0-14+deb12u1) version 12.2.0 (x86_64-linux-gnu)
+	compiled by GNU C version 12.2.0, GMP version 6.2.1, MPFR version 4.2.0, MPC version 1.3.1, isl version isl-0.25-GMP
+
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+Compiler executable checksum: df5cb71f7b1353aac39c2b59ae45fa4a
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_58c88.dir/'
+ as -v --64 -o CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o /tmp/ccxZpBFg.s
+GNU assembler version 2.40 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.40
+COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/
+LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.'
+Linking C executable cmTC_58c88
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_58c88.dir/link.txt --verbose=1
+/usr/bin/cc  -v CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o -o cmTC_58c88 
+Using built-in specs.
+COLLECT_GCC=/usr/bin/cc
+COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper
+OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+OFFLOAD_TARGET_DEFAULT=1
+Target: x86_64-linux-gnu
+Configured with: ../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) 
+COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/
+LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/
+COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_58c88' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_58c88.'
+ /usr/lib/gcc/x86_64-linux-gnu/12/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjwnXNK.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_58c88 /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/12 -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/12/../../.. CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o
+COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_58c88' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_58c88.'
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-qJFMW7'
+
+
+
+Parsed C implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/usr/lib/gcc/x86_64-linux-gnu/12/include]
+    add: [/usr/local/include]
+    add: [/usr/include/x86_64-linux-gnu]
+    add: [/usr/include]
+  end of search list found
+  collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/12/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/12/include]
+  collapse include dir [/usr/local/include] ==> [/usr/local/include]
+  collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+  collapse include dir [/usr/include] ==> [/usr/include]
+  implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/12/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+
+
+Parsed C implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-qJFMW7]
+  ignore line: []
+  ignore line: [Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_58c88/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_58c88.dir/build.make CMakeFiles/cmTC_58c88.dir/build]
+  ignore line: [gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-qJFMW7']
+  ignore line: [Building C object CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o]
+  ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/usr/bin/cc]
+  ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+  ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+  ignore line: [Target: x86_64-linux-gnu]
+  ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib zstd]
+  ignore line: [gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) ]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_58c88.dir/']
+  ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/12/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_58c88.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccxZpBFg.s]
+  ignore line: [GNU C17 (Debian 12.2.0-14+deb12u1) version 12.2.0 (x86_64-linux-gnu)]
+  ignore line: [	compiled by GNU C version 12.2.0  GMP version 6.2.1  MPFR version 4.2.0  MPC version 1.3.1  isl version isl-0.25-GMP]
+  ignore line: []
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+  ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/include-fixed"]
+  ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/12/include]
+  ignore line: [ /usr/local/include]
+  ignore line: [ /usr/include/x86_64-linux-gnu]
+  ignore line: [ /usr/include]
+  ignore line: [End of search list.]
+  ignore line: [GNU C17 (Debian 12.2.0-14+deb12u1) version 12.2.0 (x86_64-linux-gnu)]
+  ignore line: [	compiled by GNU C version 12.2.0  GMP version 6.2.1  MPFR version 4.2.0  MPC version 1.3.1  isl version isl-0.25-GMP]
+  ignore line: []
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [Compiler executable checksum: df5cb71f7b1353aac39c2b59ae45fa4a]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_58c88.dir/']
+  ignore line: [ as -v --64 -o CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o /tmp/ccxZpBFg.s]
+  ignore line: [GNU assembler version 2.40 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.40]
+  ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/]
+  ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.']
+  ignore line: [Linking C executable cmTC_58c88]
+  ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_58c88.dir/link.txt --verbose=1]
+  ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o -o cmTC_58c88 ]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/usr/bin/cc]
+  ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper]
+  ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+  ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+  ignore line: [Target: x86_64-linux-gnu]
+  ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib zstd]
+  ignore line: [gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) ]
+  ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/]
+  ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_58c88' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_58c88.']
+  link line: [ /usr/lib/gcc/x86_64-linux-gnu/12/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjwnXNK.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_58c88 /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/12 -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/12/../../.. CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/collect2] ==> ignore
+    arg [-plugin] ==> ignore
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so] ==> ignore
+    arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper] ==> ignore
+    arg [-plugin-opt=-fresolution=/tmp/ccjwnXNK.res] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [-plugin-opt=-pass-through=-lc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [--build-id] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-m] ==> ignore
+    arg [elf_x86_64] ==> ignore
+    arg [--hash-style=gnu] ==> ignore
+    arg [--as-needed] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_58c88] ==> ignore
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o]
+    arg [-L/usr/lib/gcc/x86_64-linux-gnu/12] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12]
+    arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu]
+    arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib]
+    arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+    arg [-L/lib/../lib] ==> dir [/lib/../lib]
+    arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+    arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+    arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../..]
+    arg [CMakeFiles/cmTC_58c88.dir/CMakeCCompilerABI.c.o] ==> ignore
+    arg [-lgcc] ==> lib [gcc]
+    arg [--push-state] ==> ignore
+    arg [--as-needed] ==> ignore
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [--pop-state] ==> ignore
+    arg [-lc] ==> lib [c]
+    arg [-lgcc] ==> lib [gcc]
+    arg [--push-state] ==> ignore
+    arg [--as-needed] ==> ignore
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [--pop-state] ==> ignore
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o]
+  collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+  collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+  collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+  collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12] ==> [/usr/lib/gcc/x86_64-linux-gnu/12]
+  collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+  collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib] ==> [/usr/lib]
+  collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+  collapse library dir [/lib/../lib] ==> [/lib]
+  collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+  collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+  collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../..] ==> [/usr/lib]
+  implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+  implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+  implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/12;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+  implicit fwks: []
+
+
+Detecting CXX compiler ABI info compiled with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-xka6Yk
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_f551b/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_f551b.dir/build.make CMakeFiles/cmTC_f551b.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-xka6Yk'
+Building CXX object CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o
+/usr/bin/c++   -v -o CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp
+Using built-in specs.
+COLLECT_GCC=/usr/bin/c++
+OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+OFFLOAD_TARGET_DEFAULT=1
+Target: x86_64-linux-gnu
+Configured with: ../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) 
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f551b.dir/'
+ /usr/lib/gcc/x86_64-linux-gnu/12/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f551b.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccdasago.s
+GNU C++17 (Debian 12.2.0-14+deb12u1) version 12.2.0 (x86_64-linux-gnu)
+	compiled by GNU C version 12.2.0, GMP version 6.2.1, MPFR version 4.2.0, MPC version 1.3.1, isl version isl-0.25-GMP
+
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/12"
+ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/include-fixed"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/include/c++/12
+ /usr/include/x86_64-linux-gnu/c++/12
+ /usr/include/c++/12/backward
+ /usr/lib/gcc/x86_64-linux-gnu/12/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+GNU C++17 (Debian 12.2.0-14+deb12u1) version 12.2.0 (x86_64-linux-gnu)
+	compiled by GNU C version 12.2.0, GMP version 6.2.1, MPFR version 4.2.0, MPC version 1.3.1, isl version isl-0.25-GMP
+
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+Compiler executable checksum: 18a4c0b3348b838f5ec9d956298050ac
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f551b.dir/'
+ as -v --64 -o CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccdasago.s
+GNU assembler version 2.40 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.40
+COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/
+LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.'
+Linking CXX executable cmTC_f551b
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f551b.dir/link.txt --verbose=1
+/usr/bin/c++  -v CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_f551b 
+Using built-in specs.
+COLLECT_GCC=/usr/bin/c++
+COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper
+OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+OFFLOAD_TARGET_DEFAULT=1
+Target: x86_64-linux-gnu
+Configured with: ../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) 
+COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/
+LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/
+COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f551b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f551b.'
+ /usr/lib/gcc/x86_64-linux-gnu/12/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper -plugin-opt=-fresolution=/tmp/ccCkadOY.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_f551b /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/12 -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/12/../../.. CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o
+COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f551b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f551b.'
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-xka6Yk'
+
+
+
+Parsed CXX implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/usr/include/c++/12]
+    add: [/usr/include/x86_64-linux-gnu/c++/12]
+    add: [/usr/include/c++/12/backward]
+    add: [/usr/lib/gcc/x86_64-linux-gnu/12/include]
+    add: [/usr/local/include]
+    add: [/usr/include/x86_64-linux-gnu]
+    add: [/usr/include]
+  end of search list found
+  collapse include dir [/usr/include/c++/12] ==> [/usr/include/c++/12]
+  collapse include dir [/usr/include/x86_64-linux-gnu/c++/12] ==> [/usr/include/x86_64-linux-gnu/c++/12]
+  collapse include dir [/usr/include/c++/12/backward] ==> [/usr/include/c++/12/backward]
+  collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/12/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/12/include]
+  collapse include dir [/usr/local/include] ==> [/usr/local/include]
+  collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+  collapse include dir [/usr/include] ==> [/usr/include]
+  implicit include dirs: [/usr/include/c++/12;/usr/include/x86_64-linux-gnu/c++/12;/usr/include/c++/12/backward;/usr/lib/gcc/x86_64-linux-gnu/12/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+
+
+Parsed CXX implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-xka6Yk]
+  ignore line: []
+  ignore line: [Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_f551b/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_f551b.dir/build.make CMakeFiles/cmTC_f551b.dir/build]
+  ignore line: [gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-xka6Yk']
+  ignore line: [Building CXX object CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o]
+  ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/usr/bin/c++]
+  ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+  ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+  ignore line: [Target: x86_64-linux-gnu]
+  ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib zstd]
+  ignore line: [gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) ]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f551b.dir/']
+  ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/12/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f551b.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccdasago.s]
+  ignore line: [GNU C++17 (Debian 12.2.0-14+deb12u1) version 12.2.0 (x86_64-linux-gnu)]
+  ignore line: [	compiled by GNU C version 12.2.0  GMP version 6.2.1  MPFR version 4.2.0  MPC version 1.3.1  isl version isl-0.25-GMP]
+  ignore line: []
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/12"]
+  ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+  ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/include-fixed"]
+  ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /usr/include/c++/12]
+  ignore line: [ /usr/include/x86_64-linux-gnu/c++/12]
+  ignore line: [ /usr/include/c++/12/backward]
+  ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/12/include]
+  ignore line: [ /usr/local/include]
+  ignore line: [ /usr/include/x86_64-linux-gnu]
+  ignore line: [ /usr/include]
+  ignore line: [End of search list.]
+  ignore line: [GNU C++17 (Debian 12.2.0-14+deb12u1) version 12.2.0 (x86_64-linux-gnu)]
+  ignore line: [	compiled by GNU C version 12.2.0  GMP version 6.2.1  MPFR version 4.2.0  MPC version 1.3.1  isl version isl-0.25-GMP]
+  ignore line: []
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [Compiler executable checksum: 18a4c0b3348b838f5ec9d956298050ac]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f551b.dir/']
+  ignore line: [ as -v --64 -o CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccdasago.s]
+  ignore line: [GNU assembler version 2.40 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.40]
+  ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/]
+  ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.']
+  ignore line: [Linking CXX executable cmTC_f551b]
+  ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f551b.dir/link.txt --verbose=1]
+  ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_f551b ]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/usr/bin/c++]
+  ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper]
+  ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+  ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+  ignore line: [Target: x86_64-linux-gnu]
+  ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib zstd]
+  ignore line: [gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) ]
+  ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/]
+  ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f551b' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f551b.']
+  link line: [ /usr/lib/gcc/x86_64-linux-gnu/12/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper -plugin-opt=-fresolution=/tmp/ccCkadOY.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_f551b /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/12 -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/12/../../.. CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/collect2] ==> ignore
+    arg [-plugin] ==> ignore
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so] ==> ignore
+    arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper] ==> ignore
+    arg [-plugin-opt=-fresolution=/tmp/ccCkadOY.res] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [--build-id] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-m] ==> ignore
+    arg [elf_x86_64] ==> ignore
+    arg [--hash-style=gnu] ==> ignore
+    arg [--as-needed] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_f551b] ==> ignore
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o]
+    arg [-L/usr/lib/gcc/x86_64-linux-gnu/12] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12]
+    arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu]
+    arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib]
+    arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+    arg [-L/lib/../lib] ==> dir [/lib/../lib]
+    arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+    arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+    arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../..]
+    arg [CMakeFiles/cmTC_f551b.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+    arg [-lstdc++] ==> lib [stdc++]
+    arg [-lm] ==> lib [m]
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [-lgcc] ==> lib [gcc]
+    arg [-lc] ==> lib [c]
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [-lgcc] ==> lib [gcc]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o]
+    arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o]
+  collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+  collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+  collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+  collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12] ==> [/usr/lib/gcc/x86_64-linux-gnu/12]
+  collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+  collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib] ==> [/usr/lib]
+  collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+  collapse library dir [/lib/../lib] ==> [/lib]
+  collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+  collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+  collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../..] ==> [/usr/lib]
+  implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+  implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+  implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/12;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+  implicit fwks: []
+
+
+Determining if the include file linux/futex.h exists passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-1kVKeL
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_4bbe1/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_4bbe1.dir/build.make CMakeFiles/cmTC_4bbe1.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-1kVKeL'
+Building C object CMakeFiles/cmTC_4bbe1.dir/CheckIncludeFile.c.o
+/usr/bin/cc   -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_4bbe1.dir/CheckIncludeFile.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-1kVKeL/CheckIncludeFile.c
+Linking C executable cmTC_4bbe1
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4bbe1.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_4bbe1.dir/CheckIncludeFile.c.o -o cmTC_4bbe1 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-1kVKeL'
+
+
+
+Determining if the SYS_futex exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-eoWFrt
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_b5a04/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_b5a04.dir/build.make CMakeFiles/cmTC_b5a04.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-eoWFrt'
+Building C object CMakeFiles/cmTC_b5a04.dir/CheckSymbolExists.c.o
+/usr/bin/cc   -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_b5a04.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-eoWFrt/CheckSymbolExists.c
+Linking C executable cmTC_b5a04
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b5a04.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_b5a04.dir/CheckSymbolExists.c.o -o cmTC_b5a04 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-eoWFrt'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <sys/syscall.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef SYS_futex
+  return ((int*)(&SYS_futex))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the clock_gettime exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ED8o35
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_c10a0/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_c10a0.dir/build.make CMakeFiles/cmTC_c10a0.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ED8o35'
+Building C object CMakeFiles/cmTC_c10a0.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_c10a0.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ED8o35/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ED8o35/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ED8o35/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&clock_gettime))[argc];
+      |           ^
+Linking C executable cmTC_c10a0
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c10a0.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_c10a0.dir/CheckSymbolExists.c.o -o cmTC_c10a0 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ED8o35'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <time.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef clock_gettime
+  return ((int*)(&clock_gettime))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD succeeded with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-6Hkoza
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_8d039/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_8d039.dir/build.make CMakeFiles/cmTC_8d039.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-6Hkoza'
+Building C object CMakeFiles/cmTC_8d039.dir/src.c.o
+/usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_8d039.dir/src.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-6Hkoza/src.c
+Linking C executable cmTC_8d039
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8d039.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_8d039.dir/src.c.o -o cmTC_8d039 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-6Hkoza'
+
+
+Source file was:
+#include <pthread.h>
+
+static void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_cancel(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+
+Determining if the pthread_mutex_timedlock exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-bR8L0b
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_325d8/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_325d8.dir/build.make CMakeFiles/cmTC_325d8.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-bR8L0b'
+Building C object CMakeFiles/cmTC_325d8.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_325d8.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-bR8L0b/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-bR8L0b/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-bR8L0b/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&pthread_mutex_timedlock))[argc];
+      |           ^
+Linking C executable cmTC_325d8
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_325d8.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_325d8.dir/CheckSymbolExists.c.o -o cmTC_325d8 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-bR8L0b'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <pthread.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef pthread_mutex_timedlock
+  return ((int*)(&pthread_mutex_timedlock))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the pthread_mutex_clocklock exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-r0QI2d
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_4ccfc/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_4ccfc.dir/build.make CMakeFiles/cmTC_4ccfc.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-r0QI2d'
+Building C object CMakeFiles/cmTC_4ccfc.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_4ccfc.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-r0QI2d/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-r0QI2d/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-r0QI2d/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&pthread_mutex_clocklock))[argc];
+      |           ^
+Linking C executable cmTC_4ccfc
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4ccfc.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_4ccfc.dir/CheckSymbolExists.c.o -o cmTC_4ccfc 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-r0QI2d'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <pthread.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef pthread_mutex_clocklock
+  return ((int*)(&pthread_mutex_clocklock))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the pthread_rwlock_clockrdlock exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uzVykW
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_c19c3/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_c19c3.dir/build.make CMakeFiles/cmTC_c19c3.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uzVykW'
+Building C object CMakeFiles/cmTC_c19c3.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_c19c3.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uzVykW/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uzVykW/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uzVykW/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&pthread_rwlock_clockrdlock))[argc];
+      |           ^
+Linking C executable cmTC_c19c3
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c19c3.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_c19c3.dir/CheckSymbolExists.c.o -o cmTC_c19c3 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uzVykW'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <pthread.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef pthread_rwlock_clockrdlock
+  return ((int*)(&pthread_rwlock_clockrdlock))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the pthread_rwlock_clockwrlock exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-iG3rDA
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_330d2/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_330d2.dir/build.make CMakeFiles/cmTC_330d2.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-iG3rDA'
+Building C object CMakeFiles/cmTC_330d2.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_330d2.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-iG3rDA/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-iG3rDA/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-iG3rDA/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&pthread_rwlock_clockwrlock))[argc];
+      |           ^
+Linking C executable cmTC_330d2
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_330d2.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_330d2.dir/CheckSymbolExists.c.o -o cmTC_330d2 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-iG3rDA'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <pthread.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef pthread_rwlock_clockwrlock
+  return ((int*)(&pthread_rwlock_clockwrlock))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the pthread_cond_clockwait exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RsPB0g
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ddcf1/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ddcf1.dir/build.make CMakeFiles/cmTC_ddcf1.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RsPB0g'
+Building C object CMakeFiles/cmTC_ddcf1.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_ddcf1.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RsPB0g/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RsPB0g/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RsPB0g/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&pthread_cond_clockwait))[argc];
+      |           ^
+Linking C executable cmTC_ddcf1
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ddcf1.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_ddcf1.dir/CheckSymbolExists.c.o -o cmTC_ddcf1 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RsPB0g'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <pthread.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef pthread_cond_clockwait
+  return ((int*)(&pthread_cond_clockwait))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the CLOCK_MONOTONIC exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-DmlFdW
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_7029f/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_7029f.dir/build.make CMakeFiles/cmTC_7029f.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-DmlFdW'
+Building C object CMakeFiles/cmTC_7029f.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_7029f.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-DmlFdW/CheckSymbolExists.c
+Linking C executable cmTC_7029f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7029f.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_7029f.dir/CheckSymbolExists.c.o -o cmTC_7029f 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-DmlFdW'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <time.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef CLOCK_MONOTONIC
+  return ((int*)(&CLOCK_MONOTONIC))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the vdprintf exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-EHCoQ0
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_77cba/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_77cba.dir/build.make CMakeFiles/cmTC_77cba.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-EHCoQ0'
+Building C object CMakeFiles/cmTC_77cba.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_77cba.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-EHCoQ0/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-EHCoQ0/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-EHCoQ0/CheckSymbolExists.c:9:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    9 |   return ((int*)(&vdprintf))[argc];
+      |           ^
+Linking C executable cmTC_77cba
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_77cba.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_77cba.dir/CheckSymbolExists.c.o -o cmTC_77cba 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-EHCoQ0'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <stdio.h>
+#include <stdarg.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef vdprintf
+  return ((int*)(&vdprintf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the asprintf exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-dx6IBY
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_81fc6/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_81fc6.dir/build.make CMakeFiles/cmTC_81fc6.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-dx6IBY'
+Building C object CMakeFiles/cmTC_81fc6.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_81fc6.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-dx6IBY/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-dx6IBY/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-dx6IBY/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&asprintf))[argc];
+      |           ^
+Linking C executable cmTC_81fc6
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_81fc6.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_81fc6.dir/CheckSymbolExists.c.o -o cmTC_81fc6 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-dx6IBY'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <stdio.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef asprintf
+  return ((int*)(&asprintf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the vasprintf exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-YMlDGz
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ce035/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ce035.dir/build.make CMakeFiles/cmTC_ce035.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-YMlDGz'
+Building C object CMakeFiles/cmTC_ce035.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_ce035.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-YMlDGz/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-YMlDGz/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-YMlDGz/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&vasprintf))[argc];
+      |           ^
+Linking C executable cmTC_ce035
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ce035.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_ce035.dir/CheckSymbolExists.c.o -o cmTC_ce035 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-YMlDGz'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <stdio.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef vasprintf
+  return ((int*)(&vasprintf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the getline exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-G7tO2J
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e0ffe/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_e0ffe.dir/build.make CMakeFiles/cmTC_e0ffe.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-G7tO2J'
+Building C object CMakeFiles/cmTC_e0ffe.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_e0ffe.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-G7tO2J/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-G7tO2J/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-G7tO2J/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&getline))[argc];
+      |           ^
+Linking C executable cmTC_e0ffe
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e0ffe.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_e0ffe.dir/CheckSymbolExists.c.o -o cmTC_e0ffe 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-G7tO2J'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <stdio.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef getline
+  return ((int*)(&getline))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strndup exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ZHwPGG
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ec807/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ec807.dir/build.make CMakeFiles/cmTC_ec807.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ZHwPGG'
+Building C object CMakeFiles/cmTC_ec807.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_ec807.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ZHwPGG/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ZHwPGG/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ZHwPGG/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&strndup))[argc];
+      |           ^
+Linking C executable cmTC_ec807
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ec807.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_ec807.dir/CheckSymbolExists.c.o -o cmTC_ec807 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-ZHwPGG'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <string.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strndup
+  return ((int*)(&strndup))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strdupa exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-XAkbAa
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_1c785/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_1c785.dir/build.make CMakeFiles/cmTC_1c785.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-XAkbAa'
+Building C object CMakeFiles/cmTC_1c785.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_1c785.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-XAkbAa/CheckSymbolExists.c
+Linking C executable cmTC_1c785
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1c785.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_1c785.dir/CheckSymbolExists.c.o -o cmTC_1c785 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-XAkbAa'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <string.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strdupa
+  return ((int*)(&strdupa))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strchrnul exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-hhkGlM
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_91a6d/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_91a6d.dir/build.make CMakeFiles/cmTC_91a6d.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-hhkGlM'
+Building C object CMakeFiles/cmTC_91a6d.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_91a6d.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-hhkGlM/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-hhkGlM/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-hhkGlM/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&strchrnul))[argc];
+      |           ^
+Linking C executable cmTC_91a6d
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_91a6d.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_91a6d.dir/CheckSymbolExists.c.o -o cmTC_91a6d 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-hhkGlM'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <string.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strchrnul
+  return ((int*)(&strchrnul))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the get_current_dir_name exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uOpXt0
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_bbbbf/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_bbbbf.dir/build.make CMakeFiles/cmTC_bbbbf.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uOpXt0'
+Building C object CMakeFiles/cmTC_bbbbf.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_bbbbf.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uOpXt0/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uOpXt0/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uOpXt0/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&get_current_dir_name))[argc];
+      |           ^
+Linking C executable cmTC_bbbbf
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bbbbf.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_bbbbf.dir/CheckSymbolExists.c.o -o cmTC_bbbbf 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-uOpXt0'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <unistd.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef get_current_dir_name
+  return ((int*)(&get_current_dir_name))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the MAP_FIXED_NOREPLACE exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-4KUZpP
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ea317/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ea317.dir/build.make CMakeFiles/cmTC_ea317.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-4KUZpP'
+Building C object CMakeFiles/cmTC_ea317.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_ea317.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-4KUZpP/CheckSymbolExists.c
+Linking C executable cmTC_ea317
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ea317.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_ea317.dir/CheckSymbolExists.c.o -o cmTC_ea317 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-4KUZpP'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <sys/mman.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef MAP_FIXED_NOREPLACE
+  return ((int*)(&MAP_FIXED_NOREPLACE))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sbrk exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-rhHceL
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_2f67c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_2f67c.dir/build.make CMakeFiles/cmTC_2f67c.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-rhHceL'
+Building C object CMakeFiles/cmTC_2f67c.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_2f67c.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-rhHceL/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-rhHceL/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-rhHceL/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&sbrk))[argc];
+      |           ^
+Linking C executable cmTC_2f67c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2f67c.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_2f67c.dir/CheckSymbolExists.c.o -o cmTC_2f67c 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-rhHceL'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <unistd.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sbrk
+  return ((int*)(&sbrk))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the include file stdatomic.h exists passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-9TCeSS
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_bf66c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_bf66c.dir/build.make CMakeFiles/cmTC_bf66c.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-9TCeSS'
+Building C object CMakeFiles/cmTC_bf66c.dir/CheckIncludeFile.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_bf66c.dir/CheckIncludeFile.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-9TCeSS/CheckIncludeFile.c
+Linking C executable cmTC_bf66c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bf66c.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_bf66c.dir/CheckIncludeFile.c.o -o cmTC_bf66c 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-9TCeSS'
+
+
+
+Determining if the include file alloca.h exists passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-M6dIvO
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_c4093/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_c4093.dir/build.make CMakeFiles/cmTC_c4093.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-M6dIvO'
+Building C object CMakeFiles/cmTC_c4093.dir/CheckIncludeFile.c.o
+/usr/bin/cc -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__BSD_VISIBLE=1  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_c4093.dir/CheckIncludeFile.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-M6dIvO/CheckIncludeFile.c
+Linking C executable cmTC_c4093
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c4093.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_c4093.dir/CheckIncludeFile.c.o -o cmTC_c4093 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-M6dIvO'
+
+
+
+Determining if the eaccess exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-VJgXV2
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_246a7/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_246a7.dir/build.make CMakeFiles/cmTC_246a7.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-VJgXV2'
+Building C object CMakeFiles/cmTC_246a7.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_DEFAULT_SOURCE -D_GNU_SOURCE  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_246a7.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-VJgXV2/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-VJgXV2/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-VJgXV2/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&eaccess))[argc];
+      |           ^
+Linking C executable cmTC_246a7
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_246a7.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_246a7.dir/CheckSymbolExists.c.o -o cmTC_246a7 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-VJgXV2'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <unistd.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef eaccess
+  return ((int*)(&eaccess))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the mkstemps exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RJKtTs
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e978d/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_e978d.dir/build.make CMakeFiles/cmTC_e978d.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RJKtTs'
+Building C object CMakeFiles/cmTC_e978d.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_DEFAULT_SOURCE -D_GNU_SOURCE  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_e978d.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RJKtTs/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RJKtTs/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RJKtTs/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&mkstemps))[argc];
+      |           ^
+Linking C executable cmTC_e978d
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e978d.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_e978d.dir/CheckSymbolExists.c.o -o cmTC_e978d 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-RJKtTs'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <stdlib.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef mkstemps
+  return ((int*)(&mkstemps))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the dlopen exist passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-SDqdb2
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_064f7/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_064f7.dir/build.make CMakeFiles/cmTC_064f7.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-SDqdb2'
+Building C object CMakeFiles/cmTC_064f7.dir/CheckSymbolExists.c.o
+/usr/bin/cc -D_DEFAULT_SOURCE -D_GNU_SOURCE  -g -O0  -Wall -Wextra -Wpedantic -std=c11  -o CMakeFiles/cmTC_064f7.dir/CheckSymbolExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-SDqdb2/CheckSymbolExists.c
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-SDqdb2/CheckSymbolExists.c: In function ‘main’:
+/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-SDqdb2/CheckSymbolExists.c:8:11: warning: ISO C forbids conversion of function pointer to object pointer type [-Wpedantic]
+    8 |   return ((int*)(&dlopen))[argc];
+      |           ^
+Linking C executable cmTC_064f7
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_064f7.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11  CMakeFiles/cmTC_064f7.dir/CheckSymbolExists.c.o -o cmTC_064f7  -ldl 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-SDqdb2'
+
+
+File CheckSymbolExists.c:
+/* */
+#include <dlfcn.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef dlopen
+  return ((int*)(&dlopen))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the function pthread_barrier_init exists passed with the following output:
+Change Dir: /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-DgwiAN
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e047d/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_e047d.dir/build.make CMakeFiles/cmTC_e047d.dir/build
+gmake[1]: Entering directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-DgwiAN'
+Building C object CMakeFiles/cmTC_e047d.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -g -O0  -Wall -Wextra -Wpedantic -std=c11 -DCHECK_FUNCTION_EXISTS=pthread_barrier_init -fPIE -o CMakeFiles/cmTC_e047d.dir/CheckFunctionExists.c.o -c /scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-DgwiAN/CheckFunctionExists.c
+Linking C executable cmTC_e047d
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e047d.dir/link.txt --verbose=1
+/usr/bin/cc -g -O0  -Wall -Wextra -Wpedantic -std=c11 -DCHECK_FUNCTION_EXISTS=pthread_barrier_init CMakeFiles/cmTC_e047d.dir/CheckFunctionExists.c.o -o cmTC_e047d  -lpthread 
+gmake[1]: Leaving directory '/scratch/code/sysrepo/build/CMakeFiles/CMakeScratch/TryCompile-DgwiAN'
+
+
+

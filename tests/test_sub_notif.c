@@ -351,7 +351,9 @@ test_replay(void **state)
     free(exp);
     lyd_free_tree(notif);
 
-    /* cleanup */
+    /* cleanup: disable replay support so the file is removed and the next run
+     * starts with a clean replay buffer (no stale notifications). */
+    assert_int_equal(SR_ERR_OK, sr_set_module_replay_support(st->conn, "ops", 0));
     close(fd);
 }
 
@@ -422,7 +424,9 @@ test_replay_start_time(void **state)
     free(exp);
     lyd_free_tree(notif);
 
-    /* cleanup */
+    /* cleanup: disable replay support on both modules to remove stale replay files. */
+    assert_int_equal(SR_ERR_OK, sr_set_module_replay_support(st->conn, "ops", 0));
+    assert_int_equal(SR_ERR_OK, sr_set_module_replay_support(st->conn, "test", 0));
     close(fd);
 }
 
