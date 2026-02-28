@@ -4624,6 +4624,11 @@ sr_apply_oper_changes(struct sr_mod_info_s *mod_info, sr_session_ctx_t *session,
         goto cleanup;
     }
 
+    /* update operational push timestamp for all collected modules */
+    for (uint32_t i = 0; i < mod_info->mod_count; ++i) {
+        mod_info->mods[i].shm_mod->oper_push_ts = session->oper_edit_ts;
+    }
+
     /* generate the DS diff, data, and learn what modules are changed */
     if ((err_info = sr_modinfo_oper_ds_diff(mod_info, oper_edit))) {
         goto cleanup;
@@ -5244,6 +5249,9 @@ sr_discard_oper_changes(sr_session_ctx_t *session, const char *module_name, uint
     return _sr_discard_oper_changes(session, module_name, 0, timeout_ms);
 }
 
+/* thread-local oper mod timestamp: see common.h */
+_Thread_local struct timespec sr_oper_mod_ts;
+
 API int
 sr_get_oper_changes(sr_session_ctx_t *session, const char *module_name, sr_data_t **data)
 {
@@ -5255,6 +5263,9 @@ sr_get_oper_changes(sr_session_ctx_t *session, const char *module_name, sr_data_
     SR_CHECK_ARG_APIRET(!session || !data, NULL, err_info);
 
     *data = NULL;
+
+    /* record when this edit cycle began for later use as yang-push observation timestamp */
+    sr_realtime_get(&session->oper_edit_ts);
 
     if (!session->oper_push_mod_count) {
         return sr_api_ret(session, err_info);

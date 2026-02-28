@@ -658,6 +658,8 @@ void sr_timeouttime_get(struct timespec *ts, uint32_t add_ms);
  */
 void sr_realtime_get(struct timespec *ts);
 
+extern _Thread_local struct timespec sr_oper_mod_ts;
+
 /**
  * @brief Add milliseconds to a timespec.
  *

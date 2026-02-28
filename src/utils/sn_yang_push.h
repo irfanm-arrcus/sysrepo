@@ -28,6 +28,14 @@ struct srsn_sub;
 struct srsn_timer;
 
 /**
+ * @brief Observation point-in-time type for ietf-yp-observation augment.
+ */
+typedef enum {
+    SRSN_YP_PIT_CURRENT_ACCOUNTING, /**< periodic: point when metrics were polled */
+    SRSN_YP_PIT_INITIAL_STATE,      /**< on-change sync-on-start or resync: initial state snapshot */
+} srsn_yp_pit_t;
+
+/**
  * @brief Reset the patch ID of a yang-push on-change subscription.
  *
  * @param[in] sub Subscription to use.
@@ -38,9 +46,10 @@ void srsn_yp_reset_patch_id(struct srsn_sub *sub);
  * @brief Send a push-update yang-push notification.
  *
  * @param[in] sub Subscription to use.
+ * @param[in] pit Observation point-in-time value for ietf-yp-observation augment.
  * @return err_info, NULL on success.
  */
-sr_error_info_t *srsn_yp_ntf_update_send(struct srsn_sub *sub);
+sr_error_info_t *srsn_yp_ntf_update_send(struct srsn_sub *sub, srsn_yp_pit_t pit);
 
 /**
  * @brief Create a timer and schedule periodic updates of a subscription.

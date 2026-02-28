@@ -1,0 +1,24 @@
+module test-yang-push-annotations {
+  yang-version 1.1;
+  namespace "http://tail-f.com/ns/test-yang-push-annotations";
+  prefix test-yp-ann;
+
+  import test-yang-push {
+    prefix test-yp;
+  }
+
+  import tailf-common {
+    prefix tailf;
+  }
+
+  description
+    "Annotations for test-yang-push module to export to all northbound interfaces.";
+
+  revision 2026-02-16 {
+    description "Initial version - export to all agents including CDB";
+  }
+
+  tailf:annotate-module test-yang-push {
+    tailf:export all;
+  }
+}

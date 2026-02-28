@@ -36,6 +36,8 @@
 #include "sn_common.h"
 #include "subscribed_notifications.h"
 #include "sysrepo.h"
+#include "plugins_datastore.h"
+#include "shm_mod.h"
 
 void
 srsn_yp_reset_patch_id(struct srsn_sub *sub)
@@ -44,14 +46,16 @@ srsn_yp_reset_patch_id(struct srsn_sub *sub)
 }
 
 sr_error_info_t *
-srsn_yp_ntf_update_send(struct srsn_sub *sub)
+srsn_yp_ntf_update_send(struct srsn_sub *sub, srsn_yp_pit_t pit)
 {
     sr_error_info_t *err_info = NULL;
     sr_session_ctx_t *sr_sess = NULL;
     struct lyd_node *ly_ntf = NULL;
-    struct timespec ts;
+    struct timespec ts, obs_ts;
     sr_data_t *data = NULL;
+    const struct lys_module *obs_mod;
     char buf[11];
+    char *ts_str = NULL;
     int r;
 
     /* start a new session (silently) */
@@ -65,11 +69,49 @@ srsn_yp_ntf_update_send(struct srsn_sub *sub)
         SR_CHECK_MEM_GOTO(!sr_sess->nacm_user, err_info, cleanup);
     }
 
+    /* capture current timestamp */
+    sr_realtime_get(&ts);
+
+    /* initialize observation timestamp to zero */
+    obs_ts = (struct timespec){0};
+
+    /* reset cached operational modification timestamp */
+    sr_oper_mod_ts = (struct timespec){0};
+
     /* get the data from sysrepo */
     if ((r = sr_get_data(sr_sess, sub->xpath_filter ? sub->xpath_filter : "/*", 0, 0, 0, &data))) {
         err_info = sr_sess->err_info;
         sr_sess->err_info = NULL;
         goto cleanup;
+    }
+
+    /* use accurate timestamp from the file for observation, if available */
+    if (sr_oper_mod_ts.tv_sec) {
+        obs_ts = sr_oper_mod_ts;
+    }
+
+    /* check also SHM oper push timestamps */
+    {
+        sr_mod_shm_t *mod_shm = (sr_mod_shm_t *)sr_yang_ctx.mod_shm.addr;
+        struct lyd_node *root;
+        const struct lys_module *ly_mod;
+        sr_mod_t *shm_mod;
+
+        LY_LIST_FOR(data ? data->tree : NULL, root) {
+            ly_mod = lyd_owner_module(root);
+            if (ly_mod && (shm_mod = sr_shmmod_find_module(mod_shm, ly_mod->name))) {
+                if ((shm_mod->oper_push_ts.tv_sec > obs_ts.tv_sec) ||
+                        ((shm_mod->oper_push_ts.tv_sec == obs_ts.tv_sec) && (shm_mod->oper_push_ts.tv_nsec > obs_ts.tv_nsec))) {
+                    obs_ts = shm_mod->oper_push_ts;
+                }
+            }
+        }
+    }
+
+    if (!obs_ts.tv_sec) {
+        SR_LOG_WRN("YANG-Push update notification %" PRIu32 " for \"%s\" is using current time, cached operational modification timestamp is missing!",
+                sub->id, sub->xpath_filter ? sub->xpath_filter : "/*");
+        obs_ts = ts;
     }
 
     /* create the notification */
@@ -86,13 +128,33 @@ srsn_yp_ntf_update_send(struct srsn_sub *sub)
         data->tree = NULL;
     }
 
-    /* send the notification */
+    /* ietf-yp-observation: attach timestamp and point-in-time if module is loaded */
+    obs_mod = ly_ctx_get_module_implemented(sr_yang_ctx.ly_ctx, "ietf-yp-observation");
+    if (obs_mod) {
+        if ((err_info = sr_ly_time_ts2str(&obs_ts, &ts_str))) {
+            goto cleanup;
+        }
+        if ((err_info = sr_lyd_new_term(ly_ntf, obs_mod, "timestamp", ts_str))) {
+            goto cleanup;
+        }
+        free(ts_str);
+        ts_str = NULL;
+        if ((err_info = sr_lyd_new_term(ly_ntf, obs_mod, "point-in-time",
+                (pit == SRSN_YP_PIT_INITIAL_STATE) ? "initial-state" : "current-accounting"))) {
+            goto cleanup;
+        }
+    }
+
+    /* capture actual sending timestamp */
     sr_realtime_get(&ts);
+
+    /* send the notification */
     if ((err_info = srsn_ntf_send(sub, &ts, ly_ntf))) {
         goto cleanup;
     }
 
 cleanup:
+    free(ts_str);
     lyd_free_tree(ly_ntf);
     sr_release_data(data);
     sr_session_stop(sr_sess);
@@ -109,7 +171,7 @@ srsn_yp_update_timer_cb(void *arg, int *UNUSED(freed))
     sr_error_info_t *err_info = NULL;
 
     /* send the push-update notification */
-    if ((err_info = srsn_yp_ntf_update_send(sub))) {
+    if ((err_info = srsn_yp_ntf_update_send(sub, SRSN_YP_PIT_CURRENT_ACCOUNTING))) {
         sr_errinfo_free(&err_info);
     }
 }
@@ -455,11 +517,14 @@ srsn_yp_on_change_cb(sr_session_ctx_t *session, uint32_t UNUSED(sub_id), const c
     sr_error_info_t *err_info = NULL;
     struct srsn_sub *sub = private_data;
     char *xp = NULL, buf[26], **groups = NULL, *node_path = NULL;
+    char *obs_ts_str = NULL;
     sr_change_iter_t *iter = NULL;
     sr_change_oper_t op, last_op = 0;
     const struct lyd_node *node, *par, *last_node = NULL;
+    const struct lys_module *obs_mod;
     const struct ly_ctx *ly_ctx;
     struct lyd_node *ly_yp = NULL;
+    struct timespec obs_ts;
     const char *prev_value, *prev_list;
     srsn_yp_change_t yp_op;
     int ready, r, denied;
@@ -551,6 +616,34 @@ srsn_yp_on_change_cb(sr_session_ctx_t *session, uint32_t UNUSED(sub_id), const c
 
             /* initialize edit-id */
             sub->edit_id = 1;
+
+            /* ietf-yp-observation: capture observation time on first change */
+            obs_mod = ly_ctx_get_module_implemented(ly_ctx, "ietf-yp-observation");
+            if (obs_mod) {
+                /* find module in SHM and use its oper_push_ts if available;
+                 * it carries the exact time sr_get_oper_changes() was called on
+                 * the originator side, which is the start of the application's edit cycle.
+                 * Fall back to sr_realtime_get() for running/startup/candidate DS changes or when
+                 * the originator did not go through sr_get_oper_changes(). */
+                sr_mod_shm_t *mod_shm = (sr_mod_shm_t *)sr_yang_ctx.mod_shm.addr;
+                sr_mod_t *shm_mod = sr_shmmod_find_module(mod_shm, module_name);
+                if (shm_mod && shm_mod->oper_push_ts.tv_sec) {
+                    obs_ts = shm_mod->oper_push_ts;
+                } else {
+                    sr_realtime_get(&obs_ts);
+                }
+                if (!(err_info = sr_ly_time_ts2str(&obs_ts, &obs_ts_str))) {
+                    err_info = sr_lyd_new_term(sub->change_ntf->tree, obs_mod, "timestamp", obs_ts_str);
+                    free(obs_ts_str);
+                    obs_ts_str = NULL;
+                }
+                if (!err_info) {
+                    err_info = sr_lyd_new_term(sub->change_ntf->tree, obs_mod, "point-in-time", "state-changed");
+                }
+                if (err_info) {
+                    goto cleanup_unlock;
+                }
+            }
         }
         if (!ly_yp) {
             ly_yp = lyd_child(lyd_child(sub->change_ntf->tree)->next);
@@ -591,6 +684,7 @@ cleanup_unlock:
     pthread_mutex_unlock(&sub->damp_sntimer.lock);
 
 cleanup:
+    free(obs_ts_str);
     free(node_path);
     free(xp);
     sr_free_change_iter(iter);

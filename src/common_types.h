@@ -186,6 +186,7 @@ struct sr_session_ctx_s {
     } dt[SR_DS_COUNT];              /**< Session-exclusive prepared changes. */
     int oper_edit_fetched;          /**< Marks whether the current operational ds edit has been fetched, even if
                                          session->dt[SR_DS_OPERATIONAL]->edit == NULL. */
+    struct timespec oper_edit_ts;   /**< Oper edit cycle start time. */
 
     struct sr_sess_notif_buf {
         int thread_running;         /**< Flag whether the notification buffering thread of this session is running. */

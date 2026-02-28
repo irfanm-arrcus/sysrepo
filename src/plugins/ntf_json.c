@@ -396,7 +396,26 @@ cleanup:
 static sr_error_info_t *
 srpntf_json_disable(const struct lys_module *mod)
 {
-    (void)mod;
+    sr_error_info_t *err_info = NULL;
+    time_t file_from, file_to;
+    char *path;
+
+    /* delete all replay notification files for this module */
+    if ((err_info = srpntf_find_file(mod->name, 1, 1, &file_from, &file_to))) {
+        return err_info;
+    }
+
+    while (file_from && file_to) {
+        if ((err_info = srpjson_get_notif_path(srpntf_name, mod->name, file_from, file_to, &path))) {
+            return err_info;
+        }
+        unlink(path);
+        free(path);
+
+        if ((err_info = srpntf_find_file(mod->name, file_from, file_to, &file_from, &file_to))) {
+            return err_info;
+        }
+    }
 
     return NULL;
 }
