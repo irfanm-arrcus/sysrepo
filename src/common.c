@@ -6120,6 +6120,36 @@ cleanup:
     return err_info;
 }
 
+static sr_error_info_t *
+sr_module_data_append_yanglib_ext(const struct ly_ctx *ly_ctx, struct lyd_node **data, int *loaded)
+{
+    sr_error_info_t *err_info = NULL;
+    struct lyd_node *mod_data = NULL;
+    char *yanglib_path = NULL;
+
+    /* build yang-library data file path */
+    if (asprintf(&yanglib_path, "%s/ietf-yang-library-data.xml", sr_get_repo_path()) == -1) {
+        SR_ERRINFO_MEM(&err_info);
+        goto cleanup;
+    }
+
+    /* load yang-library data from file */
+    if ((err_info = sr_lyd_parse_data(ly_ctx, NULL, yanglib_path, LYD_XML,
+            LYD_PARSE_STRICT | LYD_PARSE_OPAQ, LYD_VALIDATE_OPERATIONAL, &mod_data))) {
+        goto cleanup;
+    }
+
+    /* connect to the rest of data */
+    if ((err_info = sr_lyd_merge(data, mod_data, 1, LYD_MERGE_DESTRUCT))) {
+        goto cleanup;
+    }
+    *loaded = 1;
+
+cleanup:
+    free(yanglib_path);
+    return err_info;
+}
+
 sr_error_info_t *
 sr_module_data_append_yanglib(const struct lys_module *ly_mod, struct lyd_node **data)
 {
@@ -6127,6 +6157,12 @@ sr_module_data_append_yanglib(const struct lys_module *ly_mod, struct lyd_node *
     struct lyd_node *mod_data;
     uint32_t content_id, i;
     struct ly_set *set = NULL;
+    int loaded = 0;
+
+    /* try loading from external file first */
+    if ((err_info = sr_module_data_append_yanglib_ext(ly_mod->ctx, data, &loaded)) || loaded) {
+        return err_info;
+    }
 
     /* get content-id */
     content_id = ly_ctx_get_modules_hash(ly_mod->ctx);
