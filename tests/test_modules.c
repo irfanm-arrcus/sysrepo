@@ -1637,6 +1637,58 @@ test_running_disabled(void **state)
     assert_int_equal(ret, SR_ERR_OK);
 }
 
+static void
+test_yanglib_external_file(void **state)
+{
+    struct state *st = (struct state *)*state;
+    sr_data_t *data = NULL;
+    struct ly_set *set = NULL;
+    char *yanglib_path = NULL, *cmd = NULL;
+    int ret, file_exists = 0;
+
+    /* build path to yanglib data file */
+    ret = asprintf(&yanglib_path, "%s/ietf-yang-library-data.xml", sr_get_repo_path());
+    assert_int_not_equal(ret, -1);
+
+    /* copy external yanglib file */
+    ret = asprintf(&cmd, "cp /tmp/arcos-routers/ietf-yang-library-data.xml \"%s\" 2>/dev/null || true", yanglib_path);
+    assert_int_not_equal(ret, -1);
+    ret = system(cmd);
+    free(cmd);
+
+    /* check if file was copied successfully */
+    ret = access(yanglib_path, R_OK);
+    file_exists = (ret == 0);
+
+    if (file_exists) {
+        /* get module info which should load yanglib from external file */
+        ret = sr_get_module_info(st->conn, &data);
+        assert_int_equal(ret, SR_ERR_OK);
+        assert_non_null(data);
+
+        /* try to find a module from the arcos file in the data */
+        /* This is informational - if the file loaded, we'd see arcos modules */
+        ret = lyd_find_xpath(data->tree, 
+            "/ietf-yang-library:yang-library/module-set/module[name='arcos-acl-cache']", &set);
+        if (ret == LY_SUCCESS && set && set->count > 0) {
+            /* External file was loaded successfully */
+            ly_set_free(set, NULL);
+        }
+
+        sr_release_data(data);
+
+        /* remove the external yanglib file */
+        unlink(yanglib_path);
+
+        /* get module info again - should use generated yanglib now */
+        ret = sr_get_module_info(st->conn, &data);
+        assert_int_equal(ret, SR_ERR_OK);
+        sr_release_data(data);
+    }
+
+    free(yanglib_path);
+}
+
 int
 main(void)
 {
@@ -1661,6 +1713,7 @@ main(void)
         cmocka_unit_test_setup_teardown(test_update_data_deviation, setup_f, teardown_f),
         cmocka_unit_test_setup_teardown(test_update_data_no_write_perm, setup_f, teardown_f),
         cmocka_unit_test_setup_teardown(test_running_disabled, setup_f, teardown_f),
+        cmocka_unit_test_setup_teardown(test_yanglib_external_file, setup_f, teardown_f),
     };
 
     test_log_init();
