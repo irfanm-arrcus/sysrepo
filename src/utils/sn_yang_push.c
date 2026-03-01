@@ -57,6 +57,7 @@ srsn_yp_ntf_update_send(struct srsn_sub *sub, srsn_yp_pit_t pit)
     char buf[11];
     char *ts_str = NULL;
     int r;
+    uint32_t get_opts = 0;
 
     /* start a new session (silently) */
     if ((err_info = _sr_session_start(sub->conn, sub->ds, SR_SUB_EV_NOTIF, NULL, &sr_sess))) {
@@ -78,8 +79,12 @@ srsn_yp_ntf_update_send(struct srsn_sub *sub, srsn_yp_pit_t pit)
     /* reset cached operational modification timestamp */
     sr_oper_mod_ts = (struct timespec){0};
 
+    if (sub->ds == SR_DS_OPERATIONAL) {
+        get_opts = SR_OPER_NO_PUSH_NP_CONT | SR_OPER_NO_SUBS;
+    }
+
     /* get the data from sysrepo */
-    if ((r = sr_get_data(sr_sess, sub->xpath_filter ? sub->xpath_filter : "/*", 0, 0, 0, &data))) {
+    if ((r = sr_get_data(sr_sess, sub->xpath_filter ? sub->xpath_filter : "/*", 0, 0, get_opts, &data))) {
         err_info = sr_sess->err_info;
         sr_sess->err_info = NULL;
         goto cleanup;
