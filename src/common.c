@@ -6133,6 +6133,11 @@ sr_module_data_append_yanglib_ext(const struct ly_ctx *ly_ctx, struct lyd_node *
         goto cleanup;
     }
 
+    /* check if file exists - if not, just return without error to fall back to generation */
+    if (access(yanglib_path, F_OK) == -1) {
+        goto cleanup;
+    }
+
     /* load yang-library data from file */
     if ((err_info = sr_lyd_parse_data(ly_ctx, NULL, yanglib_path, LYD_XML,
             LYD_PARSE_STRICT | LYD_PARSE_OPAQ, LYD_VALIDATE_OPERATIONAL, &mod_data))) {
