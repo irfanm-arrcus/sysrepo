@@ -95,8 +95,8 @@ with the following leaves:
 | Leaf | Mandatory | Feature | Description |
 |------|-----------|---------|-------------|
 | `event-time` | yes | — | RFC 3339 timestamp of when the notification was generated |
-| `hostname` | no | `hostname-sequence-number` | Hostname of the publishing node |
-| `sequence-number` | no | `hostname-sequence-number` | Per-subscription monotonically increasing counter; wraps at `2^32-1` |
+| `hostname` | no | `hostname-sequence-number` | Hostname of the publishing node (from `gethostname()`) |
+| `sequence-number` | no | `hostname-sequence-number` | Per-process global monotonically increasing counter; starts at 1, wraps to 0 at `2^32-1`, then continues at 1 |
 | `contents` | — | — | `anydata` — the serialised yang-push notification XML |
 
 The module also augments `/sn:subscriptions` with:
@@ -173,8 +173,9 @@ void srsn_yp_ntf_destroy(void);
 /*
  * Build an ietf-yp-notification:envelope wrapping ly_ntf.
  *
- *   sub->seq_number is incremented.
+ *   Uses a per-process global sequence counter (1 to 2^32-1, wraps to 0).
  *   event-time is set from ts.
+ *   hostname is set from system gethostname().
  *   contents is the XML-serialised ly_ntf.
  *
  * Caller must free *ly_env with lyd_free_all().
