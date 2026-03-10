@@ -590,7 +590,8 @@ test_envelope_wrap(void **state)
     char *outer = NULL, *outer_exp = NULL;
     char *inner_str = NULL, *inner_exp = NULL;
     char *ts_str = NULL;
-    struct lyd_node *contents_node = NULL;
+    struct lyd_node *contents_node = NULL, *hostname_node = NULL;
+    const char *hostname = NULL;
     struct timespec ts, ots;
 
     /* set some configuration data */
@@ -684,12 +685,20 @@ test_envelope_wrap(void **state)
     inner_str = inner_exp = NULL;
 
     /* ---- 2. verify the full re-serialized envelope ----------------------- */
+    
+    /* Extract hostname from the envelope to use in expected output */
+    if (lyd_find_path(notif, "ietf-yp-notification:hostname", 0, &hostname_node) == LY_SUCCESS) {
+        hostname = lyd_get_value(hostname_node);
+    }
+    assert_non_null(hostname);
+    
     lyd_print_mem(&outer, notif, LYD_XML, 0);
     assert_non_null(outer);
 
     ret = asprintf(&outer_exp,
             "<envelope xmlns=\"" NS_IYPN "\">\n"
             "  <event-time>%s</event-time>\n"
+            "  <hostname>%s</hostname>\n"
             "  <sequence-number>1</sequence-number>\n"
             "  <contents>\n"
             "    <push-update xmlns=\"" NS_YP "\">\n"
@@ -707,7 +716,7 @@ test_envelope_wrap(void **state)
             "    </push-update>\n"
             "  </contents>\n"
             "</envelope>\n",
-            ts_str, sub_id, get_obs_ts(inner));
+            ts_str, hostname, sub_id, get_obs_ts(inner));
     assert_int_not_equal(ret, -1);
     assert_string_equal(outer, outer_exp);
 
@@ -720,6 +729,7 @@ test_envelope_wrap(void **state)
                 "{\n"
                 "  \"ietf-yp-notification:envelope\": {\n"
                 "    \"event-time\": \"%s\",\n"
+                "    \"hostname\": \"%s\",\n"
                 "    \"sequence-number\": 1,\n"
                 "    \"contents\": {\n"
                 "      \"ietf-yang-push:push-update\": {\n"
@@ -740,7 +750,7 @@ test_envelope_wrap(void **state)
                 "    }\n"
                 "  }\n"
                 "}\n",
-                ts_str, sub_id, get_obs_ts(inner));
+                ts_str, hostname, sub_id, get_obs_ts(inner));
         assert_int_not_equal(ret, -1);
         assert_string_equal(jstr, jexp);
         free(jstr);
@@ -782,6 +792,9 @@ test_observation_timestamp_accuracy(void **state)
     const char *obs_ts_str;
     char *exp_ts_str = NULL;
     struct sr_session_ctx_s *sess_internal;
+
+    /* ensure envelope is disabled for this test */
+    srsn_yp_ntf_set_envelope_enabled(0);
 
     /* 1. setup periodic subscription on operational DS at 2 sec interval */
     assert_int_equal(SR_ERR_OK, sr_session_start(st->conn, SR_DS_OPERATIONAL, &sess_oper));
