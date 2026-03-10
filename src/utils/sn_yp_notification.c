@@ -224,7 +224,7 @@ srsn_yp_ntf_build_envelope(struct srsn_sub *sub, const struct timespec *ts,
 
     /* sequence-number — per-process global counter (1 to 2^32) */
     static ATOMIC_T seq_counter = ATOMIC_VAR_INIT(0);
-    uint32_t seq_num = ATOMIC_INC_RELAXED(seq_counter);
+    uint32_t seq_num = ATOMIC_INC_RELAXED(seq_counter) + 1;  /* Start from 1 */
     snprintf(seq_buf, sizeof seq_buf, "%" PRIu32, seq_num);
     /* Ignore the return: the feature guard may cause LY_ENOT. */
     lyd_new_path(env, ly_ctx, "ietf-yp-notification:sequence-number", seq_buf, 0, NULL);
