@@ -92,7 +92,6 @@ struct srsn_state {
         sr_conn_ctx_t *conn;
         char *nacm_user;
         ATOMIC_T sent_count;
-        uint32_t seq_number;     /**< per-subscription sequence number for ietf-yp-notification envelope */
 
         srsn_sub_type_t type;
         union {

@@ -64,10 +64,10 @@ void srsn_yp_ntf_destroy(void);
 /**
  * @brief Build a sx:structure envelope wrapping @p ly_ntf.
  *
- * Increments sub->seq_number, sets event-time from @p ts, embeds
- * @p ly_ntf serialised as XML in the anydata contents leaf.
+ * Uses a per-process global sequence counter (1 to 2^32), sets event-time
+ * from @p ts, embeds @p ly_ntf serialised as XML in the anydata contents leaf.
  *
- * @param[in]  sub     Subscription (seq_number is incremented here).
+ * @param[in]  sub     Subscription.
  * @param[in]  ts      Event timestamp for the event-time leaf.
  * @param[in]  ly_ntf  The yang-push notification node to wrap.
  * @param[out] ly_env  Newly created envelope; caller must free with lyd_free_all().
