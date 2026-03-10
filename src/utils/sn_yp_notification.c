@@ -23,6 +23,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
+#include <unistd.h>
 
 #include <libyang/libyang.h>
 
@@ -188,7 +189,7 @@ srsn_yp_ntf_build_envelope(struct srsn_sub *sub, const struct timespec *ts,
     const struct ly_ctx *ly_ctx = LYD_CTX(ly_ntf);
     struct lyd_node *env = NULL;
     char *ts_str = NULL, *ntf_xml = NULL;
-    char seq_buf[32];
+    char seq_buf[32], hostname[256];
     uint32_t ntf_xml_len = 0;
 
     *ly_env = NULL;
@@ -212,6 +213,13 @@ srsn_yp_ntf_build_envelope(struct srsn_sub *sub, const struct timespec *ts,
         sr_errinfo_new(&err_info, SR_ERR_LY, "%s", ly_last_logmsg());
         SR_LOG_WRN("srsn_yp_ntf_build_envelope: failed to add event-time: %s", ly_last_logmsg());
         goto cleanup;
+    }
+
+    /* hostname — system hostname */
+    if (gethostname(hostname, sizeof hostname) == 0) {
+        hostname[sizeof hostname - 1] = '\0';  /* ensure null-termination */
+        /* Ignore the return: the feature guard may cause LY_ENOT. */
+        lyd_new_path(env, ly_ctx, "ietf-yp-notification:hostname", hostname, 0, NULL);
     }
 
     /* sequence-number — per-process global counter (1 to 2^32) */
