@@ -57,7 +57,8 @@ if(ENABLE_TESTS)
     # lists of all the tests
     set(tests test_modules test_context_change test_validation test_edit test_candidate test_oper_pull test_oper_push
         test_lock test_apply_changes test_copy_config test_rpc_action test_notif test_get test_process
-        test_multi_connection test_nacm test_rotation test_sub_notif test_plugin test_rwlock test_yang_push_envelope)
+        test_multi_connection test_nacm test_rotation test_sub_notif test_plugin test_rwlock test_yang_push_envelope
+        test_yang_push_revision)
 
     foreach(test_name IN LISTS tests)
         # link srobj to get the number of DS plugins available

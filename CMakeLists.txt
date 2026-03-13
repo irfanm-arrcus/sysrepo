@@ -271,7 +271,8 @@ set(LIB_SRC
     src/utils/subscribed_notifications.c
     src/utils/sn_common.c
     src/utils/sn_yang_push.c
-    src/utils/sn_yp_notification.c)
+    src/utils/sn_yp_notification.c
+    src/utils/sn_yp_revision.c)
 
 set(SYSREPOCTL_SRC
     src/executables/sysrepoctl.c)
@@ -606,6 +607,8 @@ file(GLOB yangs "${PROJECT_SOURCE_DIR}/modules/*.yang")
 install(FILES ${yangs} DESTINATION ${YANG_MODULE_DIR})
 file(GLOB sn_yangs "${PROJECT_SOURCE_DIR}/modules/subscribed_notifications/*.yang")
 install(FILES ${sn_yangs} DESTINATION ${YANG_MODULE_DIR})
+file(GLOB yp_yangs "${PROJECT_SOURCE_DIR}/yang-push-modules/*.yang")
+install(FILES ${yp_yangs} DESTINATION ${YANG_MODULE_DIR})
 
 install(TARGETS sysrepo DESTINATION ${CMAKE_INSTALL_LIBDIR})
 install(FILES ${PROJECT_BINARY_DIR}/include/sysrepo.h ${PROJECT_BINARY_DIR}/include/sysrepo_types.h

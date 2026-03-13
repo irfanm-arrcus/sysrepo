@@ -134,12 +134,17 @@ int srsn_subscribe(sr_session_ctx_t *session, const char *stream, const char *xp
  * @param[in] anchor_time Optional anchor time of the period.
  * @param[in] stop_time Optional stop-time of the subscription. Once reached, the `subscription-terminated' notification
  * is generated.
+ * @param[in] mod_ver_subs Optional first node of a ietf-yang-push-revision:module-version-subs list parsed from the
+ * establish-subscription RPC input. If non-NULL the requested module revisions/versions are validated against the
+ * modules currently in the libyang context and the call fails with an appropriate error if any constraint is not met.
+ * Pass NULL when the ietf-yang-push-revision module is not installed or no constraints were requested.
  * @param[out] fd Pipe end for reading the generated notifications. Needs to be closed.
  * @param[out] sub_id Unique subscribed-notifications ID.
  * @return Error code (::SR_ERR_OK on success).
  */
 int srsn_yang_push_periodic(sr_session_ctx_t *session, sr_datastore_t ds, const char *xpath_filter, uint32_t period_ms,
-        const struct timespec *anchor_time, const struct timespec *stop_time, int *fd, uint32_t *sub_id);
+        const struct timespec *anchor_time, const struct timespec *stop_time,
+        const struct lyd_node *mod_ver_subs, int *fd, uint32_t *sub_id);
 
 /**
  * @brief Subscribe for receiving notifications according to 'ietf-yang-push' YANG on-change subscriptions.
@@ -155,13 +160,18 @@ int srsn_yang_push_periodic(sr_session_ctx_t *session, sr_datastore_t ds, const 
  * is generated.
  * @param[in] sub_no_thread Set if the created subscriptions should not create a separate handling thread.
  * @param[in,out] sub Optional subscription structure to use and add SR subscriptions to.
+ * @param[in] mod_ver_subs Optional first node of a ietf-yang-push-revision:module-version-subs list parsed from the
+ * establish-subscription RPC input. If non-NULL the requested module revisions/versions are validated against the
+ * modules currently in the libyang context and the call fails with an appropriate error if any constraint is not met.
+ * Pass NULL when the ietf-yang-push-revision module is not installed or no constraints were requested.
  * @param[out] fd Pipe end for reading the generated notifications. Needs to be closed.
  * @param[out] sub_id Unique subscribed-notifications ID.
  * @return Error code (::SR_ERR_OK on success).
  */
 int srsn_yang_push_on_change(sr_session_ctx_t *session, sr_datastore_t ds, const char *xpath_filter,
         uint32_t dampening_period_ms, int sync_on_start, int excluded_changes[SRSN_COUNT_YP_CHANGE],
-        const struct timespec *stop_time, int sub_no_thread, sr_subscription_ctx_t **sub, int *fd, uint32_t *sub_id);
+        const struct timespec *stop_time, int sub_no_thread, sr_subscription_ctx_t **sub,
+        const struct lyd_node *mod_ver_subs, int *fd, uint32_t *sub_id);
 
 /**
  * @brief Resync a yang-push on-change subscription.

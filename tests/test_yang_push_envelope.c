@@ -226,7 +226,7 @@ test_observation_periodic(void **state)
 
     /* periodic subscription at 200 ms */
     assert_int_equal(SR_ERR_OK,
-            srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, NULL, 200, NULL, NULL, &fd, &sub_id));
+            srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, NULL, 200, NULL, NULL, NULL, &fd, &sub_id));
 
     /* wait for the first push-update */
     assert_int_equal(SR_ERR_OK, srsn_poll(fd, 2000));
@@ -328,7 +328,7 @@ test_observation_initial_state(void **state)
 
     /* on-change subscription with sync-on-start */
     assert_int_equal(SR_ERR_OK,
-            srsn_yang_push_on_change(st->sess, SR_DS_RUNNING, NULL, 0, 1, NULL, NULL, 0, NULL, &fd, &sub_id));
+            srsn_yang_push_on_change(st->sess, SR_DS_RUNNING, NULL, 0, 1, NULL, NULL, 0, NULL, NULL, &fd, &sub_id));
 
     /* wait for the initial push-update (sync-on-start) */
     assert_int_equal(SR_ERR_OK, srsn_poll(fd, 2000));
@@ -391,7 +391,7 @@ test_observation_on_change(void **state)
 
     /* on-change subscription, no sync-on-start */
     assert_int_equal(SR_ERR_OK,
-            srsn_yang_push_on_change(st->sess, SR_DS_RUNNING, NULL, 0, 0, NULL, NULL, 0, NULL, &fd, &sub_id));
+            srsn_yang_push_on_change(st->sess, SR_DS_RUNNING, NULL, 0, 0, NULL, NULL, 0, NULL, NULL, &fd, &sub_id));
 
     /* trigger a data change */
     ret = sr_set_item_str(st->sess,
@@ -526,7 +526,7 @@ test_periodic_free_while_timer_running(void **state)
 
     /* 50 ms period — timer fires very frequently, maximising the race window */
     assert_int_equal(SR_ERR_OK,
-            srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, NULL, 50, NULL, NULL, &fd, &sub_id));
+            srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, NULL, 50, NULL, NULL, NULL, &fd, &sub_id));
 
     /* Read several notifications to prove the timer thread is in full swing */
     for (i = 0; i < 5; ++i) {
@@ -607,7 +607,7 @@ test_envelope_wrap(void **state)
 
     /* periodic subscription at 200 ms */
     assert_int_equal(SR_ERR_OK,
-            srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, NULL, 200, NULL, NULL, &fd, &sub_id));
+            srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, NULL, 200, NULL, NULL, NULL, &fd, &sub_id));
 
     /* wait for the first notification (arrives as envelope) */
     assert_int_equal(SR_ERR_OK, srsn_poll(fd, 2000));
@@ -799,7 +799,7 @@ test_observation_timestamp_accuracy(void **state)
     /* 1. setup periodic subscription on operational DS at 2 sec interval */
     assert_int_equal(SR_ERR_OK, sr_session_start(st->conn, SR_DS_OPERATIONAL, &sess_oper));
     assert_int_equal(SR_ERR_OK,
-            srsn_yang_push_periodic(sess_oper, SR_DS_OPERATIONAL, NULL, 2000, NULL, NULL, &fd, &sub_id));
+            srsn_yang_push_periodic(sess_oper, SR_DS_OPERATIONAL, NULL, 2000, NULL, NULL, NULL, &fd, &sub_id));
 
     /* 2. perform first oper push into ietf-interfaces - this sets session->oper_edit_ts and then shm_mod->oper_push_ts */
     assert_int_equal(SR_ERR_OK, sr_set_item_str(sess_oper,
