@@ -525,7 +525,7 @@ test_yp_periodic(void **state)
     assert_int_equal(SR_ERR_OK, sr_apply_changes(st->sess, 0));
 
     /* periodic subscription */
-    assert_int_equal(SR_ERR_OK, srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, NULL, 200, NULL, NULL, NULL, &fd, &sub_id));
+    assert_int_equal(SR_ERR_OK, srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, NULL, 200, NULL, NULL, &fd, &sub_id));
 
     /* read and check the notif */
     assert_int_equal(SR_ERR_OK, srsn_poll(fd, 500));
@@ -617,7 +617,7 @@ test_yp_on_change(void **state)
     struct timespec ts;
 
     /* on-change subscription */
-    assert_int_equal(SR_ERR_OK, srsn_yang_push_on_change(st->sess, SR_DS_RUNNING, NULL, 0, 0, NULL, NULL, 0, NULL, NULL, &fd, &sub_id));
+    assert_int_equal(SR_ERR_OK, srsn_yang_push_on_change(st->sess, SR_DS_RUNNING, NULL, 0, 0, NULL, NULL, 0, NULL, &fd, &sub_id));
 
     /* change some configuration */
     ret = sr_set_item_str(st->sess, "/ietf-interfaces:interfaces/interface[name='eth0']/type",
@@ -864,7 +864,7 @@ test_nacm_yp_periodic(void **state)
     struct timespec ts;
 
     /* subscribe */
-    ret = srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, "/test:*", 5000, NULL, NULL, NULL, &fd, &sub_id);
+    ret = srsn_yang_push_periodic(st->sess, SR_DS_RUNNING, "/test:*", 5000, NULL, NULL, &fd, &sub_id);
     assert_int_equal(ret, SR_ERR_OK);
 
     /* read and check the notif */
@@ -908,7 +908,7 @@ test_nacm_yp_onchange(void **state)
     assert_int_equal(ret, SR_ERR_OK);
 
     /* subscribe */
-    ret = srsn_yang_push_on_change(st->sess, SR_DS_RUNNING, "/test:*", 0, 0, NULL, NULL, 0, &st->sub, NULL, &fd, &sub_id);
+    ret = srsn_yang_push_on_change(st->sess, SR_DS_RUNNING, "/test:*", 0, 0, NULL, NULL, 0, &st->sub, &fd, &sub_id);
     assert_int_equal(ret, SR_ERR_OK);
 
     /* modify some data unreadable by NACM, generates no notification */

@@ -36,7 +36,6 @@
 #include "sn_common.h"
 #include "sn_yang_push.h"
 #include "sn_yp_notification.h"
-#include "sn_yp_revision.h"
 
 API int
 srsn_filter_subtree2xpath(const struct lyd_node *subtree, sr_session_ctx_t *session, char **xpath_filter)
@@ -300,13 +299,11 @@ cleanup:
 
 API int
 srsn_yang_push_periodic(sr_session_ctx_t *session, sr_datastore_t ds, const char *xpath_filter, uint32_t period_ms,
-        const struct timespec *anchor_time, const struct timespec *stop_time,
-        const struct lyd_node *mod_ver_subs, int *fd, uint32_t *sub_id)
+        const struct timespec *anchor_time, const struct timespec *stop_time, int *fd, uint32_t *sub_id)
 {
     sr_error_info_t *err_info = NULL;
     struct srsn_sub *s = NULL;
     struct lys_module *ly_mod;
-    const char *error_identity;
 
     /* CONTEXT LOCK */
     if ((err_info = sr_lycc_lock(session->conn, SR_LOCK_READ, 0, __func__))) {
@@ -316,22 +313,13 @@ srsn_yang_push_periodic(sr_session_ctx_t *session, sr_datastore_t ds, const char
     /* check whether the yang-push module is implemented, accessing context so it must be locked */
     ly_mod = ly_ctx_get_module_implemented(sr_yang_ctx.ly_ctx, "ietf-yang-push");
 
+    /* CONTEXT UNLOCK */
+    sr_lycc_unlock(session->conn, SR_LOCK_READ, 0, __func__);
+
     if (!ly_mod) {
-        /* CONTEXT UNLOCK */
-        sr_lycc_unlock(session->conn, SR_LOCK_READ, 0, __func__);
         sr_errinfo_new(&err_info, SR_ERR_UNSUPPORTED, "Module \"ietf-yang-push\" is not implemented.");
         goto cleanup;
     }
-
-    /* validate module-version-subs constraints while context is locked */
-    if ((err_info = srsn_ypr_validate_mod_ver_subs(sr_yang_ctx.ly_ctx, mod_ver_subs, &error_identity))) {
-        /* CONTEXT UNLOCK */
-        sr_lycc_unlock(session->conn, SR_LOCK_READ, 0, __func__);
-        goto cleanup;
-    }
-
-    /* CONTEXT UNLOCK */
-    sr_lycc_unlock(session->conn, SR_LOCK_READ, 0, __func__);
 
     /* prepare the subscription structure */
     if ((err_info = srsn_sub_new(xpath_filter, stop_time, NULL, sr_session_get_connection(session), session->nacm_user,
@@ -366,11 +354,6 @@ srsn_yang_push_periodic(sr_session_ctx_t *session, sr_datastore_t ds, const char
         goto cleanup;
     }
 
-    /* send subscription-started notification (with revision augments if available) */
-    if ((err_info = srsn_ntf_send_started(s))) {
-        goto cleanup;
-    }
-
 cleanup:
     if (err_info) {
         if (s && (s->rfd > -1)) {
@@ -385,13 +368,11 @@ cleanup:
 API int
 srsn_yang_push_on_change(sr_session_ctx_t *session, sr_datastore_t ds, const char *xpath_filter,
         uint32_t dampening_period_ms, int sync_on_start, int excluded_changes[SRSN_COUNT_YP_CHANGE],
-        const struct timespec *stop_time, int sub_no_thread, sr_subscription_ctx_t **sub,
-        const struct lyd_node *mod_ver_subs, int *fd, uint32_t *sub_id)
+        const struct timespec *stop_time, int sub_no_thread, sr_subscription_ctx_t **sub, int *fd, uint32_t *sub_id)
 {
     sr_error_info_t *err_info = NULL;
     const struct lys_module *ly_mod;
     struct srsn_sub *s = NULL;
-    const char *error_identity;
     int valid;
 
     /* CONTEXT LOCK */
@@ -412,11 +393,6 @@ srsn_yang_push_on_change(sr_session_ctx_t *session, sr_datastore_t ds, const cha
     }
     if (!valid) {
         sr_errinfo_new(&err_info, SR_ERR_UNSUPPORTED, "Module \"ietf-yang-push\" feature \"on-change\" is not enabled.");
-        goto cleanup;
-    }
-
-    /* validate module-version-subs constraints while context is locked */
-    if ((err_info = srsn_ypr_validate_mod_ver_subs(sr_yang_ctx.ly_ctx, mod_ver_subs, &error_identity))) {
         goto cleanup;
     }
 
@@ -460,11 +436,6 @@ srsn_yang_push_on_change(sr_session_ctx_t *session, sr_datastore_t ds, const cha
 
     /* schedule the stop */
     if ((err_info = srsn_sub_schedule_stop(s))) {
-        goto cleanup;
-    }
-
-    /* send subscription-started notification (with revision augments if available) */
-    if ((err_info = srsn_ntf_send_started(s))) {
         goto cleanup;
     }
 
@@ -534,11 +505,6 @@ srsn_modify_xpath_filter(uint32_t sub_id, const char *xpath_filter)
         goto cleanup;
     }
 
-    /* send subscription-modified notification */
-    if ((err_info = srsn_ntf_send_modified(sub))) {
-        goto cleanup;
-    }
-
 cleanup:
     /* UNLOCK */
     srsn_unlock();
@@ -563,11 +529,6 @@ srsn_modify_stop_time(uint32_t sub_id, const struct timespec *stop_time)
     }
 
     if ((err_info = srsn_modify_stop(sub, stop_time))) {
-        goto cleanup;
-    }
-
-    /* send subscription-modified notification */
-    if ((err_info = srsn_ntf_send_modified(sub))) {
         goto cleanup;
     }
 
@@ -599,11 +560,6 @@ srsn_yang_push_modify_periodic(uint32_t sub_id, uint32_t period_ms, const struct
         goto cleanup;
     }
 
-    /* send subscription-modified notification */
-    if ((err_info = srsn_ntf_send_modified(sub))) {
-        goto cleanup;
-    }
-
 cleanup:
     /* UNLOCK */
     srsn_unlock();
@@ -629,11 +585,6 @@ srsn_yang_push_modify_on_change(uint32_t sub_id, uint32_t dampening_period_ms)
     }
 
     if ((err_info = srsn_yp_on_change_modify(sub, dampening_period_ms))) {
-        goto cleanup;
-    }
-
-    /* send subscription-modified notification */
-    if ((err_info = srsn_ntf_send_modified(sub))) {
         goto cleanup;
     }
 
