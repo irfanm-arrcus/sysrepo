@@ -796,24 +796,29 @@ test_observation_timestamp_accuracy(void **state)
     /* ensure envelope is disabled for this test */
     srsn_yp_ntf_set_envelope_enabled(0);
 
-    /* 1. setup periodic subscription on operational DS at 2 sec interval */
+    /* 1. setup periodic subscription on operational DS at 30 sec interval so the timer does not
+     *    fire before sr_apply_changes completes even under valgrind slowdown. */
     assert_int_equal(SR_ERR_OK, sr_session_start(st->conn, SR_DS_OPERATIONAL, &sess_oper));
     assert_int_equal(SR_ERR_OK,
-            srsn_yang_push_periodic(sess_oper, SR_DS_OPERATIONAL, NULL, 2000, NULL, NULL, &fd, &sub_id));
+            srsn_yang_push_periodic(sess_oper, SR_DS_OPERATIONAL, NULL, 30000, NULL, NULL, &fd, &sub_id));
 
     /* 2. perform first oper push into ietf-interfaces - this sets session->oper_edit_ts and then shm_mod->oper_push_ts */
     assert_int_equal(SR_ERR_OK, sr_set_item_str(sess_oper,
             "/ietf-interfaces:interfaces/interface[name='eth0']/type",
             "iana-if-type:ethernetCsmacd", NULL, 0));
-    
-    /* Access internal session to get the timestamp recorded by sr_get_oper_changes during sr_set_item_str */
+
+    /* Capture the edit timestamp before apply so we have the lower bound. */
     sess_internal = (struct sr_session_ctx_s *)sess_oper;
     assert_int_not_equal(0, sess_internal->oper_edit_ts.tv_sec);
     exp_ts_str = ts_to_str(&sess_internal->oper_edit_ts);
 
     assert_int_equal(SR_ERR_OK, sr_apply_changes(sess_oper, 0));
 
-    /* 3. wait for notification - it should carry the exact timestamp from step 2 */
+    /* 3. terminate immediately — this triggers a final push-update carrying the committed
+     *    oper_push_ts observation timestamp, then a subscription-terminated notification. */
+    assert_int_equal(SR_ERR_OK, srsn_terminate(sub_id, "ietf-subscribed-notifications:no-such-subscription"));
+
+    /* read push-update (observation timestamp) */
     assert_int_equal(SR_ERR_OK, srsn_poll(fd, 5000));
     assert_int_equal(SR_ERR_OK, srsn_read_notif(fd, st->ly_ctx, &ts, &notif));
     assert_non_null(notif);
